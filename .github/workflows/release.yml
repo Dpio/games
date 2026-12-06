@@ -1,0 +1,20 @@
+name: Create ExploreUnknown release
+
+on:
+  push:
+    tags: ["explore-unknown-v*"]
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - name: Publish tagged release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag \
+            --title "ExploreUnknown ${GITHUB_REF_NAME#explore-unknown-}" \
+            --notes-file site/explore-unknown/release-notes.md

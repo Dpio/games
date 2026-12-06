@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10191d">
+    <link rel="icon" href="data:,">
+    <title>Workshop · ExploreUnknown</title>
+    <script type="module" crossorigin src="/games/explore-unknown/assets/index-C_Us9gAo.js"></script>
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/index-Clr05-Wl.js">
+    <link rel="stylesheet" crossorigin href="/games/explore-unknown/assets/index-BOcly34E.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="wordmark"><span class="brand-mark" aria-hidden="true"></span>ExploreUnknown</div>
+        <span class="session-note"><i aria-hidden="true"></i>Inventory for this tab</span>
+      </div>
+    </header>
+    <main>
+      <h1>Workshop</h1>
+      <details class="card catalog-editor" id="catalog-editor">
+        <summary><h2>Catalog editor</h2></summary>
+        <div class="editor-forms">
+          <form id="new-material-form">
+            <h3>New raw material</h3>
+            <label>Raw material name<input id="new-material-name" required placeholder="e.g. Copper ore"></label>
+            <output id="material-error" class="editor-error" aria-live="polite"></output>
+            <button type="submit" id="save-material" class="secondary">Save material</button>
+          </form>
+          <form id="new-recipe-form">
+            <h3>New recipe</h3>
+            <label>Product name<input id="new-product-name" required placeholder="e.g. Copper ingot"></label>
+            <fieldset>
+              <legend>Ingredients per item</legend>
+              <div id="ingredient-rows"></div>
+              <button type="button" id="add-ingredient" class="quiet">+ Add ingredient</button>
+            </fieldset>
+            <output id="recipe-error" class="editor-error" aria-live="polite"></output>
+            <button type="submit" id="save-recipe" class="secondary">Save recipe</button>
+          </form>
+        </div>
+        <template id="ingredient-row-template">
+          <div class="ingredient-row">
+            <label>Material<select required></select></label>
+            <label>Quantity<input type="number" required min="1" step="1" value="1"></label>
+            <button type="button" class="quiet remove-ingredient" aria-label="Remove ingredient">Remove</button>
+          </div>
+        </template>
+      </details>
+      <div class="workspace">
+        <section class="card storage" aria-labelledby="storage-title">
+          <div class="section-head"><h2 id="storage-title">Inventory</h2><button class="quiet" id="clear-stock" type="button">Clear</button></div>
+          <ul id="inventory-list" aria-label="Inventory contents"></ul>
+          <form id="material-form" class="deposit">
+            <div><label for="material-select">Raw material</label><select id="material-select" required></select></div>
+            <div><label for="material-quantity">Quantity</label><input id="material-quantity" type="number" min="1" step="1" value="1" required></div>
+            <button id="add-material" class="secondary">Add to inventory <span aria-hidden="true">+</span></button>
+          </form>
+        </section>
+        <section class="card recipe" aria-labelledby="recipe-title">
+          <div class="section-head"><h2 id="recipe-title">Recipe</h2><div><label class="sr-only" for="recipe-select">Select a recipe</label><select id="recipe-select"></select></div></div>
+          <div class="recipe-preview">
+            <div class="blueprint" aria-hidden="true">
+              <div class="drawing" id="drawing"><i></i><i></i><i></i></div>
+            </div>
+            <div class="tree-pane"><h3>Ingredient tree</h3><ul id="ingredient-tree"></ul></div>
+          </div>
+          <table class="cost">
+            <caption class="sr-only">Cost to build one item</caption>
+            <thead><tr><th scope="col">Ingredient</th><th scope="col">Required</th><th scope="col">In stock</th><th scope="col">Missing</th></tr></thead>
+            <tbody id="recipe-cost"></tbody>
+          </table>
+          <div class="build-row"><span id="availability"></span><button id="build-item" type="button" class="primary">Build one <span aria-hidden="true">↗</span></button></div>
+        </section>
+      </div>
+      <section class="card terminal" aria-labelledby="terminal-title">
+        <div class="section-head"><h2 id="terminal-title"><span class="terminal-symbol" aria-hidden="true">›_</span> Console</h2>
+          <button type="button" class="quiet" id="toggle-help" aria-controls="command-help" aria-expanded="false">Help</button>
+        </div>
+        <form id="command-form">
+          <label for="command-input" class="sr-only">Console command</label><span class="prompt" aria-hidden="true">›</span>
+          <input id="command-input" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="e.g. add scrap 4">
+          <button id="run-command" class="command-submit">Run <span aria-hidden="true">↵</span></button>
+        </form>
+        <div id="command-help" hidden></div>
+      </section>
+      <output id="feedback" role="status" aria-live="polite"></output>
+    </main>
+  </body>
+</html>

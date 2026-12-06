@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10191d"><link rel="icon" href="data:,">
+    <title>Missions · ExploreUnknown</title>
+    <script type="module" crossorigin src="/games/explore-unknown/assets/index-Co4uIYja.js"></script>
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/index-Clr05-Wl.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/mission-BR7fgMp4.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/appUrl-CbIIA4eg.js">
+    <link rel="stylesheet" crossorigin href="/games/explore-unknown/assets/index-e14oDtCe.css">
+  </head>
+  <body>
+    <header>
+      <a id="candle-link" href="/games/explore-unknown/fleet/" hidden>← Candle</a>
+      <a id="workshop-link" href="/games/explore-unknown/workshop/" hidden>Materials workshop</a>
+      <span>ExploreUnknown</span>
+    </header>
+    <main>
+      <h1>Missions</h1>
+      <div class="layout">
+        <section class="library" aria-labelledby="library-heading">
+          <h2 id="library-heading">Library</h2>
+          <label>Select mission<select id="mission-select"></select></label>
+          <button type="button" id="new-mission">+ New mission</button>
+          <div class="launch"><button type="button" class="primary" id="play-solo">Play solo</button>
+            <button type="button" id="play-crew" hidden>Create room</button></div>
+        </section>
+        <form id="mission-form">
+          <label>Mission title<input id="mission-title" required maxlength="80" placeholder="Expedition name"></label>
+          <label>Landing site<select id="mission-landing"><option value="moon">Moon · capsule</option><option value="basin">Eos Basin · landing pad</option></select></label>
+          <div class="step-tools"><h2>Steps</h2><button id="add-step" type="button">+ Add step</button></div>
+          <ol id="mission-steps"></ol>
+          <label>Completion message<input id="mission-success" maxlength="160" required></label>
+          <div class="submit-row"><button type="submit" class="primary" id="save-mission">Save mission</button>
+            <output id="planner-status" role="status"></output></div>
+        </form>
+      </div>
+    </main>
+    <template id="step-template">
+      <li class="mission-step">
+        <div class="step-tools"><strong class="step-number"></strong><div class="arrows">
+          <button type="button" class="up" aria-label="Move step up">↑</button>
+          <button type="button" class="down" aria-label="Move step down">↓</button>
+          <button type="button" class="remove" aria-label="Remove step">Remove</button></div></div>
+        <div class="conditions">
+          <label>Condition<select class="step-kind"><option value="reach">Reach a location</option><option value="action">Perform an action</option></select></label>
+          <label class="action-field">Action<select class="step-action">
+            <option value="signal">Restore communications</option><option value="craft-prototype">Build a prototype</option>
+            <option value="use-prototype">Use a prototype</option><option value="repair-prototype">Repair a prototype</option>
+          </select></label>
+          <label class="place-field">Location<select class="step-place"><option value="wreck">Wreck</option><option value="mast">Mast</option><option value="capsule">Capsule</option><option value="hangar">Hangar</option><option value="basin">Eos Basin</option><option value="survey">Eos survey marker</option></select></label>
+          <label class="crew-field">Who must arrive<select class="step-crew"><option value="any">Any player</option><option value="all">Entire crew</option></select></label>
+        </div>
+        <label>Objective shown in game<input class="step-label" required maxlength="160"></label>
+      </li>
+    </template>
+  </body>
+</html>

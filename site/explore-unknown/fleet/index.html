@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b20">
+    <link rel="icon" href="data:,">
+    <title>Candle · ExploreUnknown</title>
+    <script type="module" crossorigin src="/games/explore-unknown/assets/index-CmRbUzX5.js"></script>
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/preload-helper-CKb74FEL.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/index-Clr05-Wl.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/mission-BR7fgMp4.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/profile-DwpcvNZe.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/appUrl-CbIIA4eg.js">
+    <link rel="stylesheet" crossorigin href="/games/explore-unknown/assets/index-lZn9ZC0z.css">
+  </head>
+  <body>
+    <header class="top"><a class="brand" href="/games/explore-unknown/fleet/">ExploreUnknown</a><a href="/games/explore-unknown/?mission=radio">Solo expedition</a></header>
+    <main>
+      <div class="page-title"><h1>Candle</h1><p id="connection" role="status">Connecting…</p></div>
+      <p id="notice" role="status"></p>
+      <p id="reuse-invite" hidden>If your ship is already docked, copy this address. In your open Candle tab, choose “Join by invitation” and paste it there.</p>
+      <section id="deck-room" class="card" aria-label="Candle deck" hidden>
+        <div class="deck-scene"><canvas id="fleet-deck" tabindex="0" aria-label="3D Candle deck"></canvas>
+          <div class="deck-hud"><span id="deck-hint"></span></div>
+        </div>
+        <div class="deck-help"><button type="button" id="deck-start">Board the deck</button> WASD to walk · Mouse to look · E at the map to open the briefing</div>
+      </section>
+      <dialog id="map-dialog" aria-labelledby="map-title"><p class="label">Expedition map</p><h2 id="map-title">Destination</h2>
+        <div class="launch"><label>Mission<select id="mission"></select></label><button id="launch" type="button">Launch expedition</button></div>
+        <p id="standby"></p><div class="brief-row"><button class="quiet" id="close-map" type="button">Return to deck</button>
+          <a id="planner-link" href="/games/explore-unknown/missions/" target="_blank" rel="noopener">Mission planner</a></div>
+      </dialog>
+      <section class="card" id="ship-card" aria-labelledby="ship-title" hidden>
+        <header class="card-head"><div><p class="label" id="access"></p><h2 id="ship-title"></h2></div>
+          <span class="type" id="ship-type"></span></header>
+        <div class="ship-layout">
+          <div class="plan"><canvas id="ship-plan" width="700" height="330" aria-label="Ship layout highlighting the selected compartment"></canvas></div>
+          <section class="quarters"><h3>Ship interior</h3><div id="compartments" role="group" aria-label="Select a compartment"></div><p id="room-detail"></p></section>
+        </div>
+        <div id="owner-controls" class="owner" hidden>
+          <details id="ship-edit"><summary>Ship settings</summary>
+            <form id="ship-form"><label>Ship name<input id="ship-name" required maxlength="48"></label>
+              <label>Ship class<select id="ship-class"></select></label><button type="submit">Save ship</button></form>
+          </details>
+        </div>
+        <button id="home-link" class="home quiet" type="button" hidden>Return to your ship</button>
+      </section>
+      <section class="card" id="team-card" aria-labelledby="fleet-title" hidden>
+        <header class="card-head"><div><p class="label">Candle</p><h2 id="fleet-title">Crew docks</h2></div><strong id="dock-count">0 / 4</strong></header>
+        <ol id="docks" aria-label="Four Candle docks"></ol>
+        <div class="team-actions">
+          <div id="briefing" hidden>
+            <div class="brief-row"><div class="sharing"><button id="copy-team" hidden type="button">Copy invitation</button><a id="team-invite" hidden>Crew invitation</a></div><button id="leave-team" class="quiet" type="button">Leave crew</button></div>
+            <details id="join-invite"><summary>Join by invitation</summary>
+              <form id="join-form"><label>Crew invitation URL<input id="join-url" type="text" inputmode="url" autocomplete="off" required></label>
+                <button type="submit">Join crew</button></form>
+              <p id="join-error" role="status"></p>
+            </details>
+            <p id="boarding-status" role="status"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

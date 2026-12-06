@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10151a" />
+    <link rel="icon" href="data:," />
+    <title>ExploreUnknown · Lunar expedition</title>
+    <script type="module" crossorigin src="/games/explore-unknown/assets/index-BZ-YGSBa.js"></script>
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/preload-helper-CKb74FEL.js">
+    <link rel="modulepreload" crossorigin href="/games/explore-unknown/assets/appUrl-CbIIA4eg.js">
+    <link rel="stylesheet" crossorigin href="/games/explore-unknown/assets/index-B8pv-at9.css">
+  </head>
+  <body>
+    <canvas id="scene" tabindex="0" aria-label="First-person expedition view"></canvas>
+    <header class="navigation">
+      <div class="waypoint">
+        <span class="label">Location</span>
+        <strong id="location">Capsule</strong>
+        <span id="coordinates"></span>
+        <span id="mission-objective" role="status" aria-label="Mission objective" hidden></span>
+      </div>
+      <div class="compass">
+        <span class="label">Heading</span>
+        <span id="heading">N　000°</span>
+      </div>
+    </header>
+    <div class="reticle" aria-hidden="true"></div>
+    <button id="start" type="button">Click to explore</button>
+    <footer aria-label="Controls">
+      <span><kbd>WASD</kbd> Move</span>
+      <span><kbd>Mouse</kbd> Look</span>
+      <button id="open-menu" type="button" aria-haspopup="dialog" aria-controls="game-menu"><kbd>Esc</kbd> Menu</button>
+    </footer>
+    <span id="travel-prompt" hidden></span>
+    <dialog id="game-menu" aria-labelledby="menu-title" aria-describedby="menu-status">
+      <h1 id="menu-title">Expedition menu</h1>
+      <p id="menu-status"></p>
+      <div id="menu-actions">
+        <button id="menu-resume" autofocus>Resume</button>
+        <button id="menu-reset">Reset position</button>
+        <button id="menu-restart">Restart mission</button>
+        <button id="menu-map">Return to mission map</button>
+        <a href="/games/explore-unknown/workshop/" target="_blank" rel="noopener">Materials workshop ↗</a>
+      </div>
+      <section id="restart-confirmation" hidden aria-labelledby="restart-title">
+        <h2 id="restart-title">Restart this mission?</h2>
+        <p>Your inventory and mission progress will reset.</p>
+        <button id="menu-cancel-restart">Keep playing</button>
+        <button id="menu-confirm-restart">Restart mission</button>
+      </section>
+    </dialog>
+  </body>
+</html>
