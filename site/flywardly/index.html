@@ -1655,7 +1655,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
       if (s.cash < price) return 'Insufficient funds.';
       s.cash -= price;
       s.stock.splice(i,1);
-      s.planes.push({...aircraft,id:'SP-'+s.nextPlane++,base,leased:false,auto:s.autoService});
+      s.planes.push({...aircraft,id:'FW-'+s.nextPlane++,base,leased:false,auto:s.autoService});
       return null;
     }
     function airborne(s,id) {
@@ -1832,23 +1832,23 @@ button:active:not(:disabled){filter:brightness(1.18)}
       s.startup = true;
       s.cash = 12000;
       s.rep = 40;
-      s.planes = [{id:'SP-101',type:'swift',base:'LHR',leased:true}];
+      s.planes = [{id:'FW-101',type:'swift',base:'LHR',leased:true}];
       Sim.setupPlane(s.planes[0]);
       s.nextPlane = s.nextRoute = 102;
     } else {
       s.time = 0;
       s.cash = 280000;
       s.planes = [
-        {id:'SP-101',type:'swift',base:'LHR',leased:false},
-        {id:'SP-102',type:'kite',base:'LHR',leased:false},
-        {id:'SP-103',type:'falcon',base:'LHR',leased:true}
+        {id:'FW-101',type:'swift',base:'LHR',leased:false},
+        {id:'FW-102',type:'kite',base:'LHR',leased:false},
+        {id:'FW-103',type:'falcon',base:'LHR',leased:true}
       ];
       s.routes = [
-        route('SK101','SP-101','EDI',390,145),
-        route('SK102','SP-102','CDG',450,135),
-        route('SK103','SP-103','FCO',540,235),
-        route('SK104','SP-101','AMS',720,140),
-        route('SK105','SP-102','MAD',930,220)
+        route('FW101','FW-101','EDI',390,145),
+        route('FW102','FW-102','CDG',450,135),
+        route('FW103','FW-103','FCO',540,235),
+        route('FW104','FW-101','AMS',720,140),
+        route('FW105','FW-102','MAD',930,220)
       ];
       s.nextPlane = 104;
       s.nextRoute = 106;
@@ -1950,7 +1950,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
   function save(s,r) {
     const error = validate(s,r);
     if (error) return error;
-    const record = route(r.id || 'SK' + s.nextRoute++,r.plane,r.to,r.depart,r.fare);
+    const record = route(r.id || 'FW' + s.nextRoute++,r.plane,r.to,r.depart,r.fare);
     record.from = plane(s,r.plane).base;
     if (r.id) {
       s.routes[s.routes.findIndex(x => x.id === r.id)] = record;
@@ -2074,7 +2074,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
     const cost = leased ? t.deposit : t.price;
     if (s.cash < cost) return 'Insufficient funds.';
     s.cash -= cost;
-    s.planes.push(Sim.setupPlane({id:'SP-' + s.nextPlane++,type:typeId,base,leased:!!leased},s.autoService));
+    s.planes.push(Sim.setupPlane({id:'FW-' + s.nextPlane++,type:typeId,base,leased:!!leased},s.autoService));
     return null;
   }
   function release(s,id) {
@@ -3017,7 +3017,7 @@ const Transfer=(()=>{
     const airports=new Set(sim.cities.map(c=>c.code)),models=new Set(sim.types.map(t=>t.id));
     const validPair=r=>airports.has(r.from)&&airports.has(r.to)&&r.from!==r.to;
     const charter=/^CH(?:[A-Z]{3})?\d+-\d+$/;
-    const service=/^SK\d+$/;
+    const service=/^(?:FW|SK)\d+$/;
     const rivals=list(s.rivals,5),ids=new Set();
     for(const a of [s,...rivals]){
       const player=a===s;
@@ -3033,7 +3033,7 @@ const Transfer=(()=>{
       const fleet=new Map(),routes=new Set();
       for(const p of list(a.planes,2000)){
         check(models.has(p.type)&&a.bases.includes(p.base)&&!fleet.has(p.id));
-        check(player?/^SP-\d+$/.test(p.id):new RegExp('^'+a.id+'-P\\d+$').test(p.id));
+        check(player?/^(?:FW|SP)-\d+$/.test(p.id):new RegExp('^'+a.id+'-P\\d+$').test(p.id));
         numbers(p,'age cycles condition hours sinceOverhaul');
         fleet.set(p.id,p);
       }
@@ -3065,13 +3065,15 @@ const Transfer=(()=>{
 if(typeof module!=='undefined'&&module.exports)module.exports=Transfer;
 </script>
 <script>'use strict';
-// Each slot is independent. Slot 1 keeps the key used by 0.2 and 0.4.
+// The old prefix is read only. Keep the original data intact until the
+// player resumes a slot and writes its first Flywardly snapshot.
+const legacyPrefix='skyport.';
 function saveLibrary(storage,migrate){
-  const slots=[1,2,3,4],pointer='skyport.active';
-  const key=id=>id===1?'skyport.v1':'skyport.slot.'+id;
+  const slots=[1,2,3,4],prefix='flywardly.',pointer='active';
+  const key=id=>id===1?'v1':'slot.'+id;
   const seen=new Map(),session=new Map();
   function get(k){
-    try{return storage.getItem(k)}catch{return null}
+    try{return storage.getItem(prefix+k)??storage.getItem(legacyPrefix+k)}catch{return null}
   }
   let active=Number(get(pointer));
   if(!slots.includes(active))active=1;
@@ -3105,19 +3107,22 @@ function saveLibrary(storage,migrate){
     const raw=JSON.stringify(data);
     active=id;
     try{
-      storage.setItem(key(id),raw);
+      storage.setItem(prefix+key(id),raw);
     }catch{
       session.set(id,raw);
       return 'session';
     }
     session.delete(id);
     seen.set(id,raw);
-    try{storage.setItem(pointer,String(id))}catch{}
+    try{storage.setItem(prefix+pointer,String(id))}catch{}
     return 'saved';
   }
-  return {slots,read,load,write,get active(){return active}};
+  return {slots,read,load,write,get active(){return active},
+    get sound(){try{return JSON.parse(get('sound'))}catch{return null}},
+    set sound(value){try{storage.setItem(prefix+'sound',JSON.stringify(value))}catch{}}
+  };
 }
-if(typeof module!=='undefined'&&module.exports)module.exports=saveLibrary;
+if(typeof module!=='undefined'&&module.exports)module.exports=Object.assign(saveLibrary,{legacyPrefix});
 </script>
 <script>'use strict';
 const $=q=>document.querySelector(q);
@@ -3140,7 +3145,7 @@ const library=saveLibrary(browserStorage,Sim.migrate);
 const data=library.load(library.active);
 let slot=library.active,saveName=data?.name||'',saveStatus='saved';
 let state=data?.state||null, messages=data?.messages||[], sound=data?.sound??true, compact=data?.compact??false;
-try{sound=JSON.parse(localStorage.getItem('skyport.sound'))??sound}catch{}
+sound=library.sound??sound;
 let speed=0, resumeSpeed=1, tab='board', selected='EDI', context, noticeTimer, draft, saveOK=true;
 let atTitle=true;
 const minute=()=>state.time%1440;
@@ -4407,7 +4412,7 @@ document.addEventListener('click',event=>{
   switch(a){
     case 'sound':
       sound=!sound;tone();
-      try{localStorage.setItem('skyport.sound',JSON.stringify(sound))}catch{}
+      library.sound=sound;
       if(atTitle){titleAudio();break}
       controls();storeGame();if(modal.open)settings();break;
     case 'speed':tempo(+id);break;

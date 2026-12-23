@@ -1,7 +1,7 @@
 'use strict';
 // Build inserts the content revision and the exact list of public assets.
 const prefix='flywardly:'+self.registration.scope+':';
-const current=prefix+'4f68a340e63d90c0';
+const current=prefix+'9a26c870b9e9c5cb';
 const files=["index.html","manifest.webmanifest","apple-touch-icon.png","icon-192.png","icon-512.png","maskable.png"];
 const url=file=>new URL(file,self.registration.scope).href;
 const assets=new Set(files.map(url));
