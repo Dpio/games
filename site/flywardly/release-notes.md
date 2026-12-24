@@ -1,6 +1,12 @@
-# Flywardly 1.0.0
+# Flywardly 1.0.1
 
 [Play Flywardly](https://dpio.github.io/games/flywardly/)
+
+- Select **New game → Home airport** to start at any of the 85 airports. Every starting mode supports it. The permanent headquarters costs $1,200 per night wherever you choose.
+- Your opening aircraft, charters and suggested flights use that airport. Established airlines start with five local round trips. Custom sandbox can add a second base free.
+- The main menu shows your saved headquarters. Existing airlines keep their bases and schedules.
+
+## 1.0.0
 
 - Choose **New game → Custom sandbox** for a starting budget from $100,000 to $10 million. Add any second base free alongside London. Keep the rivals or choose Solo. The original guided start is still available.
 - **More → Milestones** has 12 collectible badges. Tap a badge for a hint. Serve a hot dog with pickles to earn **Big dill** at midnight.
