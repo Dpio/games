@@ -1,6 +1,12 @@
-# Flywardly 1.0.1
+# Flywardly 1.0.2
 
 [Play Flywardly](https://dpio.github.io/games/flywardly/)
+
+- Preview your skyline in **New game → Home airport**. Look for Warsaw’s Palace of Culture, Tokyo Tower against Mount Fuji and the sails of Sydney Harbour.
+- All 85 airports have a repeatable scene. London keeps the original artwork. The other airports share regional scenery with local variations.
+- Continue an existing airline to see its home skyline. Changing operating bases leaves your home view in place. The scenery works offline.
+
+## 1.0.1
 
 - Select **New game → Home airport** to start at any of the 85 airports. Every starting mode supports it. The permanent headquarters costs $1,200 per night wherever you choose.
 - Your opening aircraft, charters and suggested flights use that airport. Established airlines start with five local round trips. Custom sandbox can add a second base free.

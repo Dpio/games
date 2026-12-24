@@ -1,7 +1,7 @@
 {
   "name": "Flywardly",
   "short_name": "Flywardly",
-  "description": "Build your airline from London Heathrow.",
+  "description": "Choose a home airport and build your own airline.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
