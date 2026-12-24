@@ -1,4 +1,10 @@
-# Flywardly 0.7.0
+# Flywardly 0.8.0
+
+- In **More → Brand → Design airline**, name your airline, choose paint colors and put a wing, heart or bolt on the tail. Cosmetic changes are free.
+- Compare ads and rewards against the next eight departures. Ads expire automatically. Rewards cost $4 per passenger on regular direct tickets and can be paused without losing credits.
+- Branding follows your airline when you export a save. Your save slot keeps its own name.
+
+## 0.7.0
 
 - In **More → Hubs**, preview connections at any base before paying for a desk. With an idle plane in London, tap **Try a schedule**. Try a Swift in Economy.
 - Connect Edinburgh and Paris through Heathrow by scheduling Edinburgh twice with Paris in between. Allow 45–180 minutes after each return. The three round trips can use different aircraft.
