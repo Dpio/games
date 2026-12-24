@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Flywardly · 1.0.3</title>
+<title>Flywardly · 1.0.4</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#101c33">
 <link rel="manifest" href="./manifest.webmanifest">
@@ -33,7 +33,7 @@ async function enableOffline(){
 }
 enableOffline();
 function installGuide(){
-  show('Flywardly · 1.0.3','<p id="offlineStatus" role="status" class="gain"></p><button class="primary" id="installNow">Install Flywardly</button>'+
+  show('Flywardly · 1.0.4','<p id="offlineStatus" role="status" class="gain"></p><button class="primary" id="installNow">Install Flywardly</button>'+
     (installed()?'<p>Launched from your home screen.</p>':'<h3>iPhone or iPad</h3><p>In Safari, tap Share → Add to Home Screen. Turn on Open as Web App if offered, then tap Add.</p>'+
     '<h3>Android</h3><p>In Chrome, tap ⋮ → Add to Home screen → Install.</p>')+
     '<p>Open the app once online and check for “Ready for offline play” here. Saves live in this browser or app. To bring an airline over, use Export save from the gear menu, then Save slots → Import save here.</p>'+
@@ -312,6 +312,9 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
   .form{grid-template-columns:1fr}
 }
 [hidden],.compact #airport{display:none}
+#compactScope{display:none;align-items:center;gap:12px;padding:6px var(--gap);background:var(--nav);color:var(--soft);border-bottom:1px solid var(--line)}
+#compactScope select{width:auto;min-width:0;margin:0;padding:7px 10px;color:white}
+.compact #compactScope:not([hidden]){display:flex}
 #event{position:absolute;z-index:2;bottom:2vh;right:var(--gap);border-radius:4px;padding:8px 12px;color:var(--gold);background:#101d32ef;font-size:.95em}
 .empty p{margin:1em auto;max-width:520px}
 .unlock{color:#c3d6e8;font-size:.9em;margin-top:1.1em}
@@ -580,7 +583,7 @@ button:is(.offerRow,.scoutRow,.airlineRow):hover{background:#26435e;color:var(--
 .saveName{display:block;margin-top:1em}
 .saveName input{margin-top:5px}
 .saveLine{overflow-wrap:anywhere}
-.atTitle #titleMenu:after{content:"v1.0.3";color:#839abc;font:500 12px Plex,monospace;position:absolute;bottom:1.6em;right:2em}
+.atTitle #titleMenu:after{content:"v1.0.4";color:#839abc;font:500 12px Plex,monospace;position:absolute;bottom:1.6em;right:2em}
 .shopTabs,.auctionHead,.fleetTools,.policy,.logHead,.fixNow,.serviceLink{display:flex;align-items:center;gap:12px}
 .shopTabs{border-bottom:1px solid #405470;margin:-.35em 0 1.25em;gap:1.6em}
 .shopTabs button{color:var(--soft);padding:.7em 0;border-bottom:3px solid transparent}
@@ -867,6 +870,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
   header{position:relative}
   footer{position:static}
   body:not(.atTitle) #airport{display:none}
+  body:not(.atTitle) #compactScope:not([hidden]){display:flex}
   #brand{display:none}
   nav #tabs button{min-height:44px}
 }
@@ -1357,7 +1361,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
   .companyMenu .listBtn{padding:.75em .2em}
 }
 </style>
-<script>window.licenses="Flywardly 1.0.3\nBabylon.js 8.56.2 is bundled, tree-shaken and minified for the globe.\n\n@babylonjs/core/license.md\n# Apache License 2.0 (Apache)\r\n\r\nApache License\r\nVersion 2.0, January 2004\r\n<http://www.apache.org/licenses/>\r\n\r\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\r\n\r\n## Definitions\r\n\r\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\r\n\r\n\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\r\n\r\n\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\r\n\r\n\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.\r\n\r\n\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\r\n\r\n\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\r\n\r\n\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\r\n\r\n\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\r\n\r\n\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, \"submitted\" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as \"Not a Contribution.\"\r\n\r\n\"Contributor\" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.\r\n\r\n## Grant of Copyright License\r\n\r\nSubject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.\r\n\r\n## Grant of Patent License\r\n\r\nSubject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.\r\n\r\n## Redistribution\r\n\r\nYou may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:\r\n\r\n1. You must give any other recipients of the Work or Derivative Works a copy of this License; and\r\n\r\n2. You must cause any modified files to carry prominent notices stating that You changed the files; and\r\n\r\n3. You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and\r\n\r\n4. If the Work includes a \"NOTICE\" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.\r\n\r\nYou may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.\r\n\r\n## Submission of Contributions\r\n\r\nUnless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.\r\n\r\n## Trademarks\r\n\r\nThis License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.\r\n\r\n## Disclaimer of Warranty\r\n\r\nUnless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.\r\n\r\n## Limitation of Liability\r\n\r\nIn no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.\r\n\r\n## Accepting Warranty or Additional Liability\r\n\r\nWhile redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.\r\n\n\n@babylonjs/core/NOTICE.md\nBabylon.js\nCopyright 2023 The Babylon.js team\n\nThe following components are included in this package:\n\nDraco Compression [v1.5.6](https://github.com/google/draco/tree/1.5.6)\nhttps://github.com/google/draco\nLicensed under the Apache 2.0 License\n\nBasis transcoder\nCopyright 2024 The Khronos Group (https://www.khronos.org/),\nLicensed under the Apache 2.0 license.\n\nGLSLang [v11.8.0](https://github.com/KhronosGroup/glslang/releases/tag/11.8.0)\nCopyright 2024 The Khronos Group (https://www.khronos.org/),\nLicensed under the Apache 2.0 license.\n\nTWGSL (https://github.com/BabylonJS/twgsl)\nCopyright 20221-2024 The Babylon.js team\nLicensed under the Apache 2.0 License\n\nmeshoptimizer (https://github.com/zeux/meshoptimizer)\nCopyright (c) 2016-2026 Arseny Kapoulkine\nLicensed under the MIT License\n\n\nworld-atlas/LICENSE\nCopyright 2013-2019 Michael Bostock\n\nPermission to use, copy, modify, and/or distribute this software for any purpose\nwith or without fee is hereby granted, provided that the above copyright notice\nand this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH\nREGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND\nFITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,\nINDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS\nOF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER\nTORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\nTHIS SOFTWARE.\n\n\ntopojson-client/LICENSE\nCopyright 2012-2019 Michael Bostock\n\nPermission to use, copy, modify, and/or distribute this software for any purpose\nwith or without fee is hereby granted, provided that the above copyright notice\nand this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH\nREGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND\nFITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,\nINDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS\nOF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER\nTORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\nTHIS SOFTWARE.\n\n\n@fontsource/space-grotesk/LICENSE\nCopyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\n\n@fontsource/ibm-plex-mono/LICENSE\nCopyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ThinItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLight.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Light.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-LightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Regular.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Italic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Medium.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-MediumItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Bold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-BoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"</script></head>
+<script>window.licenses="Flywardly 1.0.4\nBabylon.js 8.56.2 is bundled, tree-shaken and minified for the globe.\n\n@babylonjs/core/license.md\n# Apache License 2.0 (Apache)\r\n\r\nApache License\r\nVersion 2.0, January 2004\r\n<http://www.apache.org/licenses/>\r\n\r\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\r\n\r\n## Definitions\r\n\r\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\r\n\r\n\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\r\n\r\n\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\r\n\r\n\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.\r\n\r\n\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\r\n\r\n\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\r\n\r\n\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\r\n\r\n\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\r\n\r\n\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, \"submitted\" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as \"Not a Contribution.\"\r\n\r\n\"Contributor\" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.\r\n\r\n## Grant of Copyright License\r\n\r\nSubject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.\r\n\r\n## Grant of Patent License\r\n\r\nSubject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.\r\n\r\n## Redistribution\r\n\r\nYou may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:\r\n\r\n1. You must give any other recipients of the Work or Derivative Works a copy of this License; and\r\n\r\n2. You must cause any modified files to carry prominent notices stating that You changed the files; and\r\n\r\n3. You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and\r\n\r\n4. If the Work includes a \"NOTICE\" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.\r\n\r\nYou may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.\r\n\r\n## Submission of Contributions\r\n\r\nUnless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.\r\n\r\n## Trademarks\r\n\r\nThis License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.\r\n\r\n## Disclaimer of Warranty\r\n\r\nUnless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.\r\n\r\n## Limitation of Liability\r\n\r\nIn no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.\r\n\r\n## Accepting Warranty or Additional Liability\r\n\r\nWhile redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.\r\n\n\n@babylonjs/core/NOTICE.md\nBabylon.js\nCopyright 2023 The Babylon.js team\n\nThe following components are included in this package:\n\nDraco Compression [v1.5.6](https://github.com/google/draco/tree/1.5.6)\nhttps://github.com/google/draco\nLicensed under the Apache 2.0 License\n\nBasis transcoder\nCopyright 2024 The Khronos Group (https://www.khronos.org/),\nLicensed under the Apache 2.0 license.\n\nGLSLang [v11.8.0](https://github.com/KhronosGroup/glslang/releases/tag/11.8.0)\nCopyright 2024 The Khronos Group (https://www.khronos.org/),\nLicensed under the Apache 2.0 license.\n\nTWGSL (https://github.com/BabylonJS/twgsl)\nCopyright 20221-2024 The Babylon.js team\nLicensed under the Apache 2.0 License\n\nmeshoptimizer (https://github.com/zeux/meshoptimizer)\nCopyright (c) 2016-2026 Arseny Kapoulkine\nLicensed under the MIT License\n\n\nworld-atlas/LICENSE\nCopyright 2013-2019 Michael Bostock\n\nPermission to use, copy, modify, and/or distribute this software for any purpose\nwith or without fee is hereby granted, provided that the above copyright notice\nand this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH\nREGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND\nFITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,\nINDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS\nOF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER\nTORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\nTHIS SOFTWARE.\n\n\ntopojson-client/LICENSE\nCopyright 2012-2019 Michael Bostock\n\nPermission to use, copy, modify, and/or distribute this software for any purpose\nwith or without fee is hereby granted, provided that the above copyright notice\nand this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH\nREGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND\nFITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,\nINDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS\nOF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER\nTORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\nTHIS SOFTWARE.\n\n\n@fontsource/space-grotesk/LICENSE\nCopyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\n\n@fontsource/ibm-plex-mono/LICENSE\nCopyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ThinItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLight.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Light.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-LightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Regular.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Italic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Medium.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-MediumItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Bold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-BoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"</script></head>
 <body class="atTitle">
 <section id="titleSky" aria-label="Flywardly">
 <h1 id="titleLogo" aria-label="Flywardly"></h1>
@@ -1382,6 +1386,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
 </section>
 <section id="titleMenu" aria-label="Main menu"></section>
 <nav><div id="tabs"></div><button id="mainAction" class="primary"></button></nav>
+<label id="compactScope" hidden>Base<select aria-label="Filter by base"></select></label>
 <main id="panel"></main>
 <footer><button id="ticker" data-go="news"></button><button id="skip" data-go="skip" title="Run until tomorrow morning"></button></footer>
 <dialog id="modal" aria-labelledby="modalTitle"></dialog>
@@ -4734,6 +4739,7 @@ const Transfer=(()=>{
     }
     const result={state:sim.migrate(s),name,messages,sound,compact};
     if(s.bases.includes(file.save.activeBase))result.activeBase=file.save.activeBase;
+    if(file.save.allBases===true&&s.bases.length>1)result.allBases=true;
     return result;
   }
   return {encode,decode,limit};
@@ -4826,10 +4832,13 @@ let speed=0, resumeSpeed=1, tab='board', selected='EDI', context, noticeTimer, d
 let atTitle=true;
 const minute=()=>state.time%1440;
 const day=()=>Sim.day(state);
+function snapshot(name=saveName){
+  return {state,messages,sound,compact,name,activeBase:hub,allBases};
+}
 function storeGame(){
   if(atTitle||!state)return;
   const previous=saveStatus;
-  saveStatus=library.write(slot,{state,messages,sound,compact,name:saveName,activeBase:hub});
+  saveStatus=library.write(slot,snapshot());
   saveOK=saveStatus==='saved';
   if(!saveOK&&previous!==saveStatus)alertText(saveWarning());
 }
@@ -4915,7 +4924,14 @@ function draw(view=tab){
   tab=view;stats();controls();
   panel.scrollTop=0;panel.scrollLeft=0;
   renderNavigation(view);
-  const buy=tab==='fleet'||tab==='charters'||!state.planes.length;
+  const scope=$('#compactScope');
+  scope.hidden=state.bases.length<2||!['board','charters'].includes(view);
+  if(!scope.hidden){
+    const picker=scope.querySelector('select');
+    picker.innerHTML=viewOptions();
+    picker.onchange=()=>{switchBase(picker.value);draw()};
+  }
+  const buy=tab==='fleet'||tab==='charters'||!viewFleet().length;
   const action=$('#mainAction');
   action.innerHTML=sym('plus')+(buy?'Get aircraft':'Plan flight');
   action.dataset.go=buy?'shop':'plan';
@@ -4929,12 +4945,25 @@ function draw(view=tab){
   renderSection();
   updateGuide();
 }
+function emptyFleet(){
+  if(viewBase()&&!viewFleet().length)return 'No aircraft based in '+Sim.city(hub).city+' yet. Choose Get aircraft or transfer a plane here from My bases.';
+  return state.planes.length?'No aircraft match these filters.':'Your hangar is empty. Choose Get aircraft to buy or lease a plane.';
+}
+function emptyBoard(){
+  if(!viewFleet().length)return emptyFleet();
+  if(viewBase())return 'No departures from '+Sim.city(hub).city+' yet. Choose Plan flight to add a round trip.';
+  const message='No departures yet. Plan a flight to start your schedule.';
+  if(!state.startup||state.pax)return message;
+  const nearby=reachable(Sim.hq(state),Sim.model('swift')).slice(0,3).map(c=>c.city);
+  return message+'<p>Try '+nearby.join(', ')+'. You need '+money(Sim.fixed(state))+' in flight profit to cover tonight’s bills.</p>';
+}
 function board(){
-  if(!state.routes.length&&state.guide){
+  const flights=sortedBoard();
+  if(!flights.length&&state.guide){
     panel.innerHTML='';
     return;
   }
-  panel.innerHTML=grid('board',boardColumns(),sortedBoard().map(({r,a})=>{
+  panel.innerHTML=grid('board',boardColumns(),flights.map(({r,a})=>{
     const t=type(r.plane), occupied=a.pax+(a.connecting||0),load=occupied/a.seats;
     const status=a.status==='Scheduled'&&r.depart-minute()<=30?'Boarding':a.status;
     return `<button data-go="flight:${r.id}" class="row">
@@ -4946,14 +4975,14 @@ function board(){
       <div><span class="status ${status.split(' ')[0]}">${status}</span></div>
       <div title="${a.progress||status==='In flight'||a.cancelled?'Actual':'Estimated'} trip profit">${profit(a.profit)}</div>
       <div class="go">${sym('right',16)}</div></button>`;
-  }),!state.planes.length?'Your hangar is empty. Choose Get aircraft to buy or lease a plane.':'No departures yet. Plan a flight to start your schedule.'+(state.startup&&state.pax===0?'<p>Try '+reachable(Sim.hq(state),Sim.model('swift')).slice(0,3).map(c=>c.city).join(', ')+'. You need '+money(Sim.fixed(state))+' in flight profit to cover tonight’s bills.</p>':''));
+  }),flights.length?'':emptyBoard());
 }
 function fleet(){
   const rows=filteredFleet();
   panel.innerHTML=fleetTools()+filterControls()+grid('fleet',['Aircraft','Registration','Base','Condition','Daily cost','Schedule',''],rows.map(({p})=>{
     const t=Sim.model(p.type),routes=state.routes.filter(r=>r.plane===p.id);
     return `<button class="row" data-go="aircraft:${p.id}"><div class="model">${planeImg(t.id)}<span>${t.name}<small class="serviceStatus">${Sim.cabin(p).seats} seats</small></span></div><div>${p.id} <small>${p.leased?'Leased':'Owned'}</small></div><div class="mono">${p.base}</div><div>${gauge(p)}<small class="serviceStatus">${p.auto?'Auto':p.condition<80?'Service due':'Manual'}</small></div><div>${money(t.upkeep+(p.leased?t.lease:0))}</div><div>${CabinUI.refitTime(p)||(routes.length?routes.map(r=>r.to).join(' · '):'Available')}</div><div class="go">${sym('right',16)}</div></button>`;
-  }),state.planes.length?'No aircraft match these filters.':'Your hangar is empty. Choose Get aircraft to buy or lease a plane.');
+  }),emptyFleet());
   attachFilters();
 }
 function aircraft(id){
@@ -4980,7 +5009,7 @@ function allModels(){
     <div class="actions">${btn('buy:'+t.id,'Buy '+money(t.price),'secondary',state.cash<t.price)}${btn('lease:'+t.id,'Lease '+money(t.deposit),'primary',state.cash<t.deposit)}</div></div>`).join(''),true)
 }
 function charters(){
-  panel.innerHTML=grid('jobs',['Client','Round trip','Travelers','Departure window','Payout',''],Sim.jobs(state).map(j=>{
+  panel.innerHTML=grid('jobs',['Client','Round trip','Travelers','Departure window','Payout',''],viewFlights(Sim.jobs(state)).map(j=>{
     const expired=j.end<=minute(),valid=state.planes.some(p=>Sim.charterSlots(state,j.id,p.id).length>0);
     return `<button data-go="job:${j.id}" class="row" ${expired?'disabled':''}><div>${j.client}</div><div class="journey">${flag(Sim.city(j.to).iso)}<b>${Sim.city(j.to).city}</b><small>${j.from} ⇄ ${j.to}</small></div><div>${j.pax}</div><div class="mono">${clock(j.start)} – ${clock(j.end)}</div><div class="gain mono">${money(j.revenue)}</div><div class="go">${expired?'Expired':valid?'Review':'No slot'} ${sym('right',14)}</div></button>`;
   }),'All charters taken. More offers arrive at midnight.')+'<p class="note">Charters fly once and pay a guaranteed amount. Your aircraft must be back at its base by midnight. All times use the same airport clock.</p>';
@@ -5004,23 +5033,30 @@ function job(id){
 }
 </script>
 <script>'use strict';
-let hub=data?.activeBase,shopBase='LHR',inspecting='LHR',destination='EDI';
+let hub=data?.activeBase,allBases=data?.allBases===true,shopBase='LHR',inspecting='LHR',destination='EDI';
 const airports=[...Sim.cities].sort((a,b)=>a.city.localeCompare(b.city));
 const airportName=code=>Sim.city(code).city+' · '+code;
 const stationed=code=>state.planes.filter(p=>p.base===code);
 const based=code=>state.bases.includes(code);
 const airportOptions=(codes,chosen)=>codes.map(code=>option(code,airportName(code),code===chosen)).join('');
 const basePicker=(id,code)=>`<select id="${id}" aria-label="Operating base">${airportOptions(state.bases,code)}</select>`;
-// This is the player's view. The permanent HQ and the airline's routes stay put.
-function setOperatingBase(code){
+// All bases keeps a real airport for the skyline, map and delivery defaults.
+const viewBase=()=>state.bases.length>1&&!allBases?hub:'';
+const viewFleet=()=>viewBase()?stationed(hub):state.planes;
+const viewFlights=routes=>viewBase()?routes.filter(r=>r.from===hub):routes;
+function viewOptions(){
+  if(state.bases.length===1)return airportOptions(state.bases,hub);
+  return option('','All bases',!viewBase())+airportOptions(state.bases,viewBase());
+}
+function setOperatingBase(code,overview=false){
   hub=based(code)?code:Sim.hq(state);
+  allBases=overview&&state.bases.length>1;
   selected=hub;
-  if(baseFilter)baseFilter=hub;
   showOperatingBase();
 }
 function switchBase(code){
-  if(!based(code)||code===hub)return;
-  setOperatingBase(code);
+  if(state.bases.length<2||code===viewBase()||(code!==''&&!based(code)))return;
+  setOperatingBase(code||hub,code==='');
   storeGame();
   if(tab==='map')draw('map');
 }
@@ -5150,7 +5186,7 @@ function operations(a,id,arg){
     case 'transfer':transfer(id,arg);break;
     case 'move':{
       const target=$('#moveTo').value,err=Sim.transfer(state,id,target);
-      if(!err)setOperatingBase(target);
+      if(!err)setOperatingBase(target,allBases);
       done(err,id+' moved to '+airportName(target),'fleet');break;
     }
     case 'from':switchBase(id);plan();break;
@@ -5747,10 +5783,11 @@ function previewAirport(code){
 function showOperatingBase(){
   showScenery(hub);
   const place=$('#place'),switchable=state.bases.length>1;
-  place.innerHTML=icon('pin',21)+(hub==='LHR'?'London Heathrow':Sim.city(hub).city)+' <span>'+hub+'</span>'+
-    (switchable?'<select aria-label="Switch operating base" title="Switch operating base">'+airportOptions(state.bases,hub)+'</select>':'');
+  const label=allBases?sym('map',21)+'All bases':icon('pin',21)+(hub==='LHR'?'London Heathrow':Sim.city(hub).city)+' <span>'+hub+'</span>';
+  place.innerHTML=label+(switchable?'<select aria-label="Switch operating base" title="Switch operating base">'+viewOptions()+'</select>':'');
   if(switchable)place.querySelector('select').onchange=e=>{
     switchBase(e.target.value);
+    draw();
     place.querySelector('select').focus({preventScroll:true});
   };
 }
@@ -5786,13 +5823,12 @@ function reset(mode,difficulty,options={}){
   news(mode==='sandbox'?'Custom sandbox · Choose an aircraft to start your schedule.':mode==='empty'?'Time is paused. Take as long as you like to choose your aircraft.':
     state.startup?'One plane, $12,000 and a clear schedule. Plan your first flights, then press play.':
     'Your airline is based in '+Sim.city(Sim.hq(state)).city+'. Open Schedule to find gaps between flights.');
-  enterGame(Sim.hq(state));
+  enterGame(Sim.hq(state),false);
 }
-function enterGame(activeBase=hub){
+function enterGame(activeBase,overview){
   if(!state||state.over)return;
   atTitle=false;speed=0;resumeSpeed=1;fraction=0;last=performance.now();
-  hub=based(activeBase)?activeBase:Sim.hq(state);
-  showOperatingBase();
+  setOperatingBase(activeBase,overview);
   shopBase=inspecting=hub;
   selected=destination=state.routes.find(r=>r.from===hub)?.to||(hub==='LHR'?'EDI':byDistance(hub)[0].code);
   chartKey='profit';clearFilters();
@@ -5827,7 +5863,7 @@ function projectedProfit(){
 // Reassigning or cancelling a route simply changes the next suggested action.
 function nextFlight(){
   let next;
-  for(const r of state.routes){
+  for(const r of viewFlights(state.routes)){
     const wait=r.depart-minute()+(state.flown[r.id]||r.depart<=minute()?1440:0);
     if(!next||wait<next.wait)next={r,wait};
   }
@@ -5851,14 +5887,15 @@ function guideContent(){
       city+' · '+pax+' passengers. You collected '+money(revenue)+' and spent '+money(cost)+' on the trip, for a '+money(Math.abs(net))+(net<0?' loss.':' profit.')+' Let’s check your midnight bills.',
       'finances','Check finances'];
   }
-  if(!state.planes.length)return [1,'Choose your first aircraft',
-    'You’re based in '+Sim.city(Sim.hq(state)).city+' with '+money(state.cash)+'. The Swift 42 is a good first plane. Buy it to keep daily costs low, or lease it to keep more cash.',
+  const fleet=viewFleet();
+  if(!fleet.length)return [1,viewBase()?'Choose an aircraft for '+hub:'Choose your first aircraft',
+    'You’re based in '+Sim.city(hub).city+' with '+money(state.cash)+'. The Swift 42 is a good first plane. Buy it to keep daily costs low, or lease it to keep more cash.',
     'shop','Aircraft market'];
   const next=nextFlight();
   if(!next){
-    const seats=type(state.planes[0].id).seats;
-    const home=state.planes[0].base;
-    const to=home!=='LHR'?reachable(home,type(state.planes[0].id))[0]?.code:seats<=42?'EDI':seats<=90?'CDG':'FCO';
+    const seats=type(fleet[0].id).seats;
+    const home=fleet[0].base;
+    const to=home!=='LHR'?reachable(home,type(fleet[0].id))[0]?.code:seats<=42?'EDI':seats<=90?'CDG':'FCO';
     if(!to)return [2,'Choose a longer-range aircraft','No destinations are in range from '+home+'. You can transfer the plane from Fleet or pick a different model.','fleet','Open fleet'];
     return [2,'Plan your first flight',
       'Try a daily round trip to '+Sim.city(to).city+'. Your plane returns automatically. Change the suggested fare to see how many seats you’ll fill.',
@@ -5943,7 +5980,7 @@ function resumeSlot(id){
     return;
   }
   slot=id;saveName=d.name||'';state=d.state;messages=d.messages||[];compact=!!d.compact;
-  enterGame(d.activeBase??Sim.hq(state));
+  enterGame(d.activeBase,d.allBases===true);
 }
 function setupGame(copy=false,chosen){
   const available=library.slots.filter(id=>!copy||id!==slot);
@@ -6012,7 +6049,7 @@ function commitStart(){
   const {id,copy,name,mode,difficulty,options}=pendingStart;
   pendingStart=null;
   if(copy){
-    const status=library.write(id,{state,messages,sound,compact,name,activeBase:hub});
+    const status=library.write(id,snapshot(name));
     if(status==='changed')return show('Slot changed','<p>Another tab changed this slot. Choose a different slot.</p>'+btn('fork','Choose slot','primary'));
     slot=id;saveName=name;saveStatus=status;saveOK=status==='saved';
     modal.close();tempo(0);
@@ -6039,7 +6076,7 @@ function profiles(action,id){
 }
 
 function downloadSave(){
-  const raw=Transfer.encode({state,messages,sound,compact,name:saveName,activeBase:hub});
+  const raw=Transfer.encode(snapshot());
   const link=document.createElement('a');
   link.href=URL.createObjectURL(new Blob([raw],{type:'application/json'}));
   link.download='Flywardly-slot-'+slot+'-day-'+day()+'.json';
@@ -6151,24 +6188,25 @@ function purchaseUsed(id){
   const err=Sim.buyUsed(state,id,shopBase,CabinUI.current());
   if(err)return done(err);
   const p=state.planes.at(-1);
-  setOperatingBase(shopBase);
+  setOperatingBase(shopBase,allBases);
   if(service)Sim.maintain(state,p.id,'service');
   done(null,Sim.model(p.type).name+' delivered to '+hub+' at '+Math.floor(p.condition)+'% condition.',state.guide?'board':'fleet');
 }
 function fleetTools(){
-  const due=state.planes.filter(p=>p.condition<80).length;
-  return `<section class="fleetTools"><div><b>${state.planes.length} aircraft</b><span>${due?'<strong class="amber">'+due+' due for service</strong>':'No service due'}</span></div>
+  const fleet=viewFleet(),due=fleet.filter(p=>p.condition<80).length;
+  return `<section class="fleetTools"><div><b>${fleet.length} aircraft</b><span>${due?'<strong class="amber">'+due+' due for service</strong>':'No service due'}</span></div>
     ${btn('workshop','Maintenance','secondary')}${btn('fleetUsed','Second-hand market','secondary')}</section>`;
 }
 function workshop(){
-  const list=state.planes.map(p=>Sim.health(state,p.id)).sort((a,b)=>a.condition-b.condition);
+  const list=viewFleet().map(p=>Sim.health(state,p.id)).sort((a,b)=>a.condition-b.condition);
   const on=state.autoService&&list.every(p=>p.auto);
-  show('Fleet maintenance',`<p>Service is due below 80%. Below 75%, a breakdown can cancel a flight and force an emergency repair.</p>
+  show(viewBase()?'Maintenance · '+hub:'Fleet maintenance',`<p>Service is due below 80%. Below 75%, a breakdown can cancel a flight and force an emergency repair.</p>
+    ${viewBase()?'<p class="caption">Choose All bases for airline-wide overnight service settings.</p>':`
     <div class="policy"><div><b>Overnight service</b><small>${list.filter(p=>p.auto).length} of ${list.length} on · ${money(Sim.autoCost(state))} forecast tonight</small></div>
     ${btn('policy:all:'+(on?'off':'on'),on?'Turn all off':'Turn all on','secondary')}</div>
-    <p class="caption">Applies to current and future aircraft. The lowest condition gets priority after nightly bills, as cash allows.</p>
+    <p class="caption">Applies to current and future aircraft. The lowest condition gets priority after nightly bills, as cash allows.</p>`}
     ${list.map(h=>btn('care:'+h.id,`<span>${type(h.id).name}<small>${h.id} · ${h.base}</small></span><span>${gauge(h)}<small>${dueLabel(h)}</small></span>
-    <span>${h.auto?'Auto':'Manual'}<small>${h.airborne?'In flight':'On ground'}</small></span>${sym('right',14)}`,'careRow')).join('')||'<p class="rangeNote">Your hangar is empty.</p>'}
+    <span>${h.auto?'Auto':'Manual'}<small>${h.airborne?'In flight':'On ground'}</small></span>${sym('right',14)}`,'careRow')).join('')||'<p class="rangeNote">'+emptyFleet()+'</p>'}
     <div class="actions">${btn('close','Done','primary')}</div>`,true);
 }
 function serviceDesk(id){
@@ -6184,7 +6222,7 @@ function serviceDesk(id){
     ${job('service','Routine service','Restore condition to 93%.',h.service)}
     ${job('overhaul','Overhaul','Restore 100% and reset the operating cost premium.',h.overhaul)}
     <p class="caption">Work is immediate on the ground. Cash available · ${money(state.cash)}</p>
-    <div class="actions">${btn('workshop','All aircraft','secondary')}${btn('aircraft:'+id,'Aircraft details','secondary')}</div>`,true);
+    <div class="actions">${btn('workshop',viewBase()?hub+' aircraft':'All aircraft','secondary')}${btn('aircraft:'+id,'Aircraft details','secondary')}</div>`,true);
 }
 function hangarActions(action,id,arg){
   if(CabinUI.action(action,id))return true;
@@ -6629,12 +6667,12 @@ function cateringActions(action,id,arg){
 </script>
 <script>'use strict';
 // Ordering is for display only. Never reorder the underlying routes or aircraft.
-let fleetOrder='id',baseFilter='',modelFilter='',boardOrder=3,descending=false;
+let fleetOrder='id',modelFilter='',boardOrder=3,descending=false;
 function clearFilters(){
-  fleetOrder='id';baseFilter='';modelFilter='';boardOrder=3;descending=false;
+  fleetOrder='id';modelFilter='';boardOrder=3;descending=false;
 }
 function sortedBoard(){
-  const keyed=state.routes.map(r=>{
+  const keyed=viewFlights(state.routes).map(r=>{
     const a=Sim.info(state,r);
     return {r,a,key:[r.id,Sim.city(r.to).city,type(r.plane).name+r.plane,r.depart,a.pax,a.status,a.profit][boardOrder]};
   });
@@ -6645,8 +6683,7 @@ function boardColumns(){
     name?btn('order:'+i,name+(boardOrder===i?(descending?' ↓':' ↑'):''),boardOrder===i?'sorted':''):'');
 }
 function filteredFleet(){
-  if(!based(baseFilter))baseFilter='';
-  const rows=state.planes.filter(p=>(!baseFilter||baseFilter===p.base)&&(!modelFilter||modelFilter===p.type))
+  const rows=viewFleet().filter(p=>!modelFilter||modelFilter===p.type)
     .map(p=>({p,...Timetable.row(state,p.id)}));
   for(const row of rows){
     const p=row.p,t=type(p.id);
@@ -6659,13 +6696,13 @@ function filteredFleet(){
 function filterControls(){
   const sorts={id:'Registration',model:'Aircraft model',base:'Home base',depart:'First departure',gap:'Largest gap',busy:'Most scheduled',condition:'Lowest condition',age:'Oldest first',cost:'Highest daily cost'};
   return `<div class="fleetFilters">
-    <select aria-label="Filter by base" id="fleetBase">${option('','All bases')}${airportOptions(state.bases,baseFilter)}</select>
+    <select aria-label="Filter by base" id="fleetBase">${viewOptions()}</select>
     <select aria-label="Filter by model" id="fleetModel">${option('','All aircraft')}${Sim.types.map(t=>option(t.id,t.name,t.id===modelFilter)).join('')}</select>
     <label>Sort by<select id="fleetOrder">${Object.entries(sorts).map(([v,name])=>option(v,name,v===fleetOrder)).join('')}</select></label>
-    ${baseFilter||modelFilter?btn('unfilter','Clear','quiet'):''}</div>`;
+    ${viewBase()||modelFilter?btn('unfilter','Clear','quiet'):''}</div>`;
 }
 function attachFilters(){
-  $('#fleetBase').onchange=e=>{baseFilter=e.target.value;switchBase(baseFilter);draw()};
+  $('#fleetBase').onchange=e=>{switchBase(e.target.value);draw()};
   $('#fleetModel').onchange=e=>{modelFilter=e.target.value;draw()};
   $('#fleetOrder').onchange=e=>{fleetOrder=e.target.value;draw()};
 }
@@ -6696,7 +6733,7 @@ function schedule(){
         <button data-go="aircraft:${p.id}" class="railName">${planeImg(p.type)}<span><b>${p.id} · ${p.base}</b><small>${type(p.id).name} · ${duration(busy)}</small></span></button>
         <div class="rail" data-plane="${p.id}">${gaps.map(g=>freeBlock(p,g)).join('')}${blocks.map(flightBlock).join('')}<i class="now"></i></div></div>`).join('')}
     </div></div>
-    ${rows.length?'<p class="note">Each bar includes the return and turnaround. Earlier gaps start tomorrow. Charters occupy today only.</p>':'<div class="empty">'+(state.planes.length?'No aircraft match these filters.':'Get an aircraft to start building your schedule.')+'</div>'}
+    ${rows.length?'<p class="note">Each bar includes the return and turnaround. Earlier gaps start tomorrow. Charters occupy today only.</p>':'<div class="empty">'+emptyFleet()+'</div>'}
     </section>`;
   attachFilters();updateNeedle();
   const table=$('.timetable');
@@ -6816,7 +6853,7 @@ function scheduleActions(a,id,arg){
       break;
     }
     case 'order':descending=boardOrder===+id?!descending:false;boardOrder=+id;board();updateGuide();break;
-    case 'unfilter':clearFilters();draw();break;
+    case 'unfilter':clearFilters();switchBase('');draw();break;
     case 'gap':gapPlanner(id,+arg);break;
     case 'fit':plan(arg,id,null,plane(id).base,+$('#gapTime').value);break;
     case 'moveFlight':moveFlight(id);break;
@@ -7711,7 +7748,8 @@ function preview(r,a=Sim.info(state,r,true),summary=false){
     </div>`;
 }
 function plan(to,id,existing,from,preferred){
-  const origin=from||existing?.from||(id?plane(id).base:stationed(hub).length?hub:state.planes[0]?.base)||hub;
+  const origin=from||existing?.from||(id&&plane(id).base)||viewBase()||
+    (stationed(hub).length?hub:state.planes[0]?.base)||hub;
   const planes=stationed(origin);
   if(!planes.length)return shop(origin);
   const local=byDistance(origin);
@@ -7929,11 +7967,11 @@ document.addEventListener('click',event=>{
     case 'settings':settings();break;
     case 'help':help();break;
     case 'install':installGuide();break;
-    case 'credits':show('Credits & licenses','<p>Flywardly 1.0.3 · Original airline sandbox<br>Airport illustration generated with OpenAI. Map data from Natural Earth via world-atlas.</p><pre id="credits"></pre>',true);$('#credits').textContent=window.licenses||'See third-party notices in the offline edition.';break;
+    case 'credits':show('Credits & licenses','<p>Flywardly 1.0.4 · Original airline sandbox<br>Airport illustration generated with OpenAI. Map data from Natural Earth via world-atlas.</p><pre id="credits"></pre>',true);$('#credits').textContent=window.licenses||'See third-party notices in the offline edition.';break;
     case 'rep':reputationReport();break;
     case 'compact':compact=!compact;storeGame();draw();modal.close();break;
     case 'title':titleScreen();break;
-    case 'continue':enterGame();break;
+    case 'continue':enterGame(hub,allBases);break;
     case 'compare':shopBase=$('#delivery')?.value||shopBase;allModels();break;
     case 'finish':finishGuide();break;
     case 'teach':modal.close();state.guide={};tempo(0);draw('board');break;
@@ -7944,7 +7982,7 @@ document.addEventListener('click',event=>{
     case 'buy':case 'lease':confirmAircraft(id,a==='lease');break;
     case 'rent':case 'own':{
       const err=Sim.acquire(state,id,a==='rent',shopBase,CabinUI.current());
-      if(!err)setOperatingBase(shopBase);
+      if(!err)setOperatingBase(shopBase,allBases);
       done(err,Sim.model(id).name+' joined your fleet at '+shopBase+'.',state.guide?'board':'fleet');break;
     }
     case 'aircraft':aircraft(id);break;
@@ -7956,7 +7994,7 @@ document.addEventListener('click',event=>{
     case 'revise':{const r=state.routes.find(x=>x.id===id);plan(r.to,r.plane,r);break;}
     case 'save':{
       const err=Sim.save(state,draft);
-      if(!err){setOperatingBase(draft.from);inspecting=hub;destination=draft.to}
+      if(!err){setOperatingBase(draft.from,allBases);inspecting=hub;destination=draft.to}
       done(err,'Daily '+draft.from+' ⇄ '+draft.to+' scheduled for '+clock(draft.depart)+'.',tab==='schedule'&&!state.guide?'schedule':'board');break;
     }
     case 'remove':show('Cancel '+id+'?','<p>This removes the flight from the schedule. Completed trips stay in your accounts.</p><div class="actions">'+btn('flight:'+id,'Back','secondary')+btn('cancel:'+id,'Cancel flight','danger')+'</div>');break;

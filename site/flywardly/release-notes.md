@@ -1,6 +1,12 @@
-# Flywardly 1.0.3
+# Flywardly 1.0.4
 
 [Play Flywardly](https://dpio.github.io/games/flywardly/)
+
+- Select a base on **Flights**, **Fleet** or **Schedule** to see its departures and aircraft across all three tabs. Choose **All bases** to see the full network. Each save remembers the selection.
+- A round trip belongs to the airport it starts from. Charters, maintenance lists and fleet counts follow the same rule. Other bases keep flying and the airline shares one balance.
+- The base picker stays available when scenery is hidden. A base without aircraft offers local delivery.
+
+## 1.0.3
 
 - Tap the airport name on **Flights** to switch between your bases. The skyline changes immediately. You’ll see the switcher once you have two bases.
 - **Manage base** now shows the local skyline. Opening or managing a base, choosing a map origin, filtering the fleet or schedule by base, and selecting a connection airport also change the view.
