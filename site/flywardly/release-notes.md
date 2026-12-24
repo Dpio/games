@@ -1,6 +1,13 @@
-# Flywardly 1.0.4
+# Flywardly 1.0.5
 
 [Play Flywardly](https://dpio.github.io/games/flywardly/)
+
+- In **Finances**, choose **All bases** to compare seven days of recorded net profit with today’s forecast. On phones, find Finances under **More**.
+- Select a base to see its local costs, profit before and after shared charges, and what the rest of the airline made on the same days. Tap a day to inspect the statement.
+- Shared staffing and advertising follow aircraft counts at midnight. Opening a base, buying or selling an aircraft, signing a lease and transferring a plane affect cash directly.
+- Existing saves keep their company history. Local reports start with the first day whose transactions can be assigned to airports.
+
+## 1.0.4
 
 - Select a base on **Flights**, **Fleet** or **Schedule** to see its departures and aircraft across all three tabs. Choose **All bases** to see the full network. Each save remembers the selection.
 - A round trip belongs to the airport it starts from. Charters, maintenance lists and fleet counts follow the same rule. Other bases keep flying and the airline shares one balance.
