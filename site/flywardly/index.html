@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Flywardly · 0.5.2</title>
+<title>Flywardly · 0.6.0</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#101c33">
 <link rel="manifest" href="./manifest.webmanifest">
@@ -33,7 +33,7 @@ async function enableOffline(){
 }
 enableOffline();
 function installGuide(){
-  show('Flywardly · 0.5.2','<p id="offlineStatus" role="status" class="gain"></p><button class="primary" id="installNow">Install Flywardly</button>'+
+  show('Flywardly · 0.6.0','<p id="offlineStatus" role="status" class="gain"></p><button class="primary" id="installNow">Install Flywardly</button>'+
     (installed()?'<p>Launched from your home screen.</p>':'<h3>iPhone or iPad</h3><p>In Safari, tap Share → Add to Home Screen. Turn on Open as Web App if offered, then tap Add.</p>'+
     '<h3>Android</h3><p>In Chrome, tap ⋮ → Add to Home screen → Install.</p>')+
     '<p>Open the app once online and check for “Ready for offline play” here. Saves live in this browser or app. To bring an airline over, use Export save from the gear menu, then Save slots → Import save here.</p>'+
@@ -574,7 +574,7 @@ button:is(.offerRow,.scoutRow,.airlineRow):hover{background:#26435e;color:var(--
 .saveName{display:block;margin-top:1em}
 .saveName input{margin-top:5px}
 .saveLine{overflow-wrap:anywhere}
-.atTitle #titleMenu:after{content:"v0.5.2";color:#839abc;font:500 12px Plex,monospace;position:absolute;bottom:1.6em;right:2em}
+.atTitle #titleMenu:after{content:"v0.6.0";color:#839abc;font:500 12px Plex,monospace;position:absolute;bottom:1.6em;right:2em}
 .shopTabs,.auctionHead,.fleetTools,.policy,.logHead,.fixNow,.serviceLink{display:flex;align-items:center;gap:12px}
 .shopTabs{border-bottom:1px solid #405470;margin:-.35em 0 1.25em;gap:1.6em}
 .shopTabs button{color:var(--soft);padding:.7em 0;border-bottom:3px solid transparent}
@@ -989,7 +989,188 @@ button:active:not(:disabled){filter:brightness(1.18)}
   .pickerFlight{display:none}
 }
 </style>
-<script>window.licenses="Flywardly 0.5.2\nBabylon.js 8.56.2 is bundled, tree-shaken and minified for the globe.\n\n@babylonjs/core/license.md\n# Apache License 2.0 (Apache)\r\n\r\nApache License\r\nVersion 2.0, January 2004\r\n<http://www.apache.org/licenses/>\r\n\r\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\r\n\r\n## Definitions\r\n\r\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\r\n\r\n\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\r\n\r\n\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\r\n\r\n\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.\r\n\r\n\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\r\n\r\n\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\r\n\r\n\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\r\n\r\n\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\r\n\r\n\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, \"submitted\" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as \"Not a Contribution.\"\r\n\r\n\"Contributor\" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.\r\n\r\n## Grant of Copyright License\r\n\r\nSubject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.\r\n\r\n## Grant of Patent License\r\n\r\nSubject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.\r\n\r\n## Redistribution\r\n\r\nYou may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:\r\n\r\n1. You must give any other recipients of the Work or Derivative Works a copy of this License; and\r\n\r\n2. You must cause any modified files to carry prominent notices stating that You changed the files; and\r\n\r\n3. You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and\r\n\r\n4. If the Work includes a \"NOTICE\" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.\r\n\r\nYou may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.\r\n\r\n## Submission of Contributions\r\n\r\nUnless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.\r\n\r\n## Trademarks\r\n\r\nThis License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.\r\n\r\n## Disclaimer of Warranty\r\n\r\nUnless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.\r\n\r\n## Limitation of Liability\r\n\r\nIn no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.\r\n\r\n## Accepting Warranty or Additional Liability\r\n\r\nWhile redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.\r\n\n\n@babylonjs/core/NOTICE.md\nBabylon.js\nCopyright 2023 The Babylon.js team\n\nThe following components are included in this package:\n\nDraco Compression [v1.5.6](https://github.com/google/draco/tree/1.5.6)\nhttps://github.com/google/draco\nLicensed under the Apache 2.0 License\n\nBasis transcoder\nCopyright 2024 The Khronos Group (https://www.khronos.org/),\nLicensed under the Apache 2.0 license.\n\nGLSLang [v11.8.0](https://github.com/KhronosGroup/glslang/releases/tag/11.8.0)\nCopyright 2024 The Khronos Group (https://www.khronos.org/),\nLicensed under the Apache 2.0 license.\n\nTWGSL (https://github.com/BabylonJS/twgsl)\nCopyright 20221-2024 The Babylon.js team\nLicensed under the Apache 2.0 License\n\nmeshoptimizer (https://github.com/zeux/meshoptimizer)\nCopyright (c) 2016-2026 Arseny Kapoulkine\nLicensed under the MIT License\n\n\nworld-atlas/LICENSE\nCopyright 2013-2019 Michael Bostock\n\nPermission to use, copy, modify, and/or distribute this software for any purpose\nwith or without fee is hereby granted, provided that the above copyright notice\nand this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH\nREGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND\nFITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,\nINDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS\nOF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER\nTORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\nTHIS SOFTWARE.\n\n\ntopojson-client/LICENSE\nCopyright 2012-2019 Michael Bostock\n\nPermission to use, copy, modify, and/or distribute this software for any purpose\nwith or without fee is hereby granted, provided that the above copyright notice\nand this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH\nREGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND\nFITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,\nINDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS\nOF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER\nTORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\nTHIS SOFTWARE.\n\n\n@fontsource/space-grotesk/LICENSE\nCopyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\n\n@fontsource/ibm-plex-mono/LICENSE\nCopyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ThinItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLight.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Light.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-LightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Regular.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Italic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Medium.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-MediumItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Bold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-BoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"</script></head>
+<style>/* Aircraft interiors, class yields and refit queue */
+.cabinEditor,.cabinPanel,.seatAdjust,.classBookings,#premiumPrices{min-width:0}
+.cabinEditor{margin:12px 0;background:#102139;border:1px solid #3b5679;border-radius:6px}
+.cabinEditor summary,#premiumPrices summary{color:#9fe5ee;cursor:pointer;font-weight:700;line-height:1.55;padding:11px 12px}
+.cabinEditor summary::marker,#premiumPrices summary::marker{color:var(--gold)}
+#layoutSummary{float:right;color:#eef6ff;font-size:.93em}
+.cabinEditor summary:after{content:'';display:block;clear:both}
+.cabinPanel{border-top:1px solid var(--line);padding:12px}
+.cabinPresets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.cabinPresets button,.seatAdjust button{background:#243e5d;color:#cee4fc;font-size:.92em;min-height:42px;border-radius:4px;padding:0 3px}
+.cabinPresets button:hover,.seatAdjust button:enabled:hover{color:white;background:#345a80}
+.cabinPresets button[aria-pressed=true]{color:#102139;background:var(--gold);box-shadow:inset 0 -3px #ab6813}
+.seatMap{display:block;width:100%;margin:12px auto 6px}
+.seat-economy{fill:var(--green);color:var(--green)}
+.seat-business{fill:#76c2ff;color:#76c2ff}
+.seat-first{fill:var(--gold);color:var(--gold)}
+#seatNumbers{display:flex;align-items:center;justify-content:space-between;font-size:.9em;padding-block:4px 10px}
+#seatNumbers b{font-family:Plex,monospace}
+.seatAdjust{display:grid;grid-template-columns:5em 42px minmax(0,1fr) 42px;gap:8px;align-items:center;margin-bottom:6px}
+.seatAdjust label{font-size:.92em;font-weight:700}
+.seatAdjust input[type=range]{margin:0;padding:0;min-width:0;height:44px;background:transparent;accent-color:var(--gold);border:none;cursor:pointer}
+.seatAdjust #seat-business{accent-color:#76c2ff}
+.seatAdjust button{font-size:20px}
+.cabinPanel .caption{font-size:.85em}
+.trialRoute:not([hidden]){display:flex;align-items:center;gap:12px;white-space:nowrap;margin-top:12px;padding-top:12px;border-top:1px solid #37526e;font-weight:700}
+.trialRoute select{margin:0;min-width:0}
+.classBookings{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin:9px 0}
+.classBookings>div{flex:1}
+.classBookings span,.classBookings b,.classBookings small{display:block;font-size:.89em}
+.classBookings b{line-height:1.6;font-family:Plex,monospace}
+.trialStats .pair{margin-top:5px}
+.cabinLink{white-space:normal;text-align:left;color:#c4e7fd}
+.cabinLink strong{margin-left:auto;color:var(--gold);text-align:right}
+.cabinLink small{display:block;font-weight:500;margin-top:4px;color:#bbcede}
+#premiumPrices summary{padding:10px 0 2px;font-size:.92em}
+.premiumFields{display:flex;gap:10px;margin:9px 0}
+.premiumFields label{flex:1;min-width:0}
+.premiumFields input::placeholder{color:#b7cde3;opacity:1}
+#refitQuote{margin-top:12px}
+#refitQuote .warn{margin:.5em 0}
+@media(max-width:760px){
+  .cabinPanel{padding:10px}
+  .cabinEditor summary{padding:12px 9px}
+  .cabinPresets{gap:4px}
+  .cabinPresets button{font-size:clamp(11px,3.3vw,14px)}
+  .seatAdjust{grid-template-columns:4.5em 40px minmax(0,1fr) 40px;gap:6px}
+  .cabinPresets button,.seatAdjust button{min-height:44px}
+  #seatNumbers{font-size:.85em}
+  .inside:has(.cabinEditor)>.actions{position:sticky;bottom:0;padding:10px 0;background:#142742;border-top:1px solid var(--line);margin-top:12px}
+  .inside:has(.cabinEditor){padding-bottom:8px}
+}
+@media(max-width:360px){
+  .cabinPresets{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cabinPresets button{font-size:13px}
+  #seatNumbers span{display:flex;flex-direction:column;align-items:center}
+  #layoutSummary{font-size:.8em;margin-top:2px}
+  .cabinEditor summary{font-size:14px}
+  .trialRoute:not([hidden]){display:block;white-space:normal}
+  .trialRoute select{display:block;margin-top:5px;max-width:100%}
+}
+</style>
+<style>/* Catering counter and pixel recipe editor */
+.galley{display:grid;grid-template-columns:1.04fr 1fr;gap:clamp(24px,4vw,86px);padding:1.65em var(--gap);max-width:1580px;margin:auto}
+.galley>div{min-width:0}
+.menuHead{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.menuHead small{font-size:.77em;letter-spacing:.14em;color:var(--gold)}
+.menuHead h2{font-size:1.3em}
+.menuHead .quiet{color:#8fe0ea;display:flex;gap:5px}
+.galley p,.mealPolicy p{margin:.65em 0 1.15em;color:#bbcee6;font-size:.94em}
+.galley .menuFoot{font-size:.89em}
+.menuDishes{background:#152c49;border:1px solid #37536f;border-radius:6px;overflow:hidden}
+.dishArt{width:7.7em;height:auto;display:block;flex-shrink:0}
+.menuDish,.menuDrink{display:flex;align-items:center;white-space:normal;width:100%;text-align:left;gap:1em;padding:1em .9em}
+.menuDish+.menuDish{border-top:1px solid #3c5370}
+.menuDish:hover,.menuDrink:hover{background:#254367}
+.menuDish>span,.menuDrink>span{display:block;min-width:0;margin-right:auto;overflow-wrap:anywhere}
+.menuDish>span b,.menuDish>strong{font-size:1.15em}
+.menuDish>strong{color:var(--gold);font-family:Plex,monospace}
+.menuDish small,.menuDrink small{display:block;line-height:1.4;margin-top:.4em;font-weight:500;letter-spacing:0}
+.menuDish>svg:last-child,.menuDrink>svg:last-child{color:#92afc7}
+.menuDrinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6em;margin-top:.6em}
+.menuDrink{background:#132740;border:1px solid #304762;border-radius:5px;padding:.7em .5em;gap:.45em}
+.menuDrink .dishArt{width:4.15em}
+.till{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid #37516b;border-radius:5px;background:#0e1e34;margin:.5em 0}
+.till>div{padding:.8em .65em;display:grid;gap:4px;overflow-wrap:anywhere}
+.till>div+div{border-left:1px solid #2d4560}
+.till b{font:600 1em Plex,monospace}
+.menuReview{border-top:1px solid #334964;padding:.95em 0}
+.menuReview>div{display:flex;align-items:center;justify-content:space-between;gap:.45em;flex-wrap:wrap}
+.menuReview b{letter-spacing:.05em;color:var(--gold)}
+.menuReview b span{color:#50627a}
+.menuReview p,.galley .firstReview{font-size:1em;color:#e3efff;margin:.4em 0 0}
+.firstReview{padding:1em;background:#172e4a;border-radius:6px;border-left:3px solid #7edade}
+.firstReview small{display:block;margin-top:8px;line-height:1.45}
+.mealInputs,.mealBases,.mealExtras,#mealPreview{display:grid;gap:8px}
+.mealInputs{grid-template-columns:minmax(0,1fr) 7em}
+.mealPolicy label,.mealInputs label{display:block;font-weight:bold;min-width:0;font-size:.93em}
+.mealPolicy label+label{margin-top:1em}
+.mealPolicy .dishTaste{margin-top:1em;background:#0e1f37;border:1px solid #385877;padding:.7em .9em;border-radius:5px}
+.dishTaste p{margin:0}
+.dishTaste .menuHead{flex-wrap:wrap;gap:5px;margin-top:6px;min-height:26px;font-size:.92em}
+.dishTaste small{line-height:1.4}
+#mealPreview{align-items:center;grid-template-columns:minmax(0,1fr) 1.4fr;background:#0e2036;border:1px solid #385776;border-radius:6px;margin-bottom:1em;padding:.6em 1em}
+#mealPreview .dishArt{width:100%;max-width:155px;justify-self:center}
+#mealPreview .pair:last-child{border:0}
+#mealPreview strong{font-family:Plex,monospace}
+.mealEditor h3{margin:.8em 0 .45em}
+.mealBases,.mealExtras{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mealBases button,.mealExtras button{position:relative;flex-direction:column;justify-content:center;align-items:center;min-height:46px;background:#213956;border-radius:5px;gap:3px;padding:7px 2px;box-shadow:inset 0 0 0 1px #425e7d;font-size:.95em}
+.mealBases button:hover,.mealExtras button:hover{background:#2b4668}
+.mealBases .dishArt{width:min(100%,4.5em)}
+.mealBases button[aria-pressed=true],.mealExtras button[aria-pressed=true]{color:#ffe28c;box-shadow:inset 0 0 0 2px var(--gold);background:#30445a}
+.mealExtras button[aria-pressed=true] small{color:#fff3c2}
+.mealEditor .actions{position:sticky;bottom:0;background:#142742;padding:10px 0;margin-top:0;border-top:1px solid #385776}
+#dishHint{margin:.75em 0;color:#a8e7e6;font-size:.9em}
+@media(max-width:980px){
+  .galley{grid-template-columns:1fr;gap:12px;max-width:680px;padding-block:16px}
+}
+@media(max-width:600px){
+  .menuHead{gap:6px}
+  .menuHead h2{font-size:1.19em}
+  .menuHead .primary,.menuHead .secondary{padding:0 12px}
+  .menuDish{gap:9px;padding:12px 8px;min-height:92px}
+  .menuDish .dishArt{width:5.7em}
+  .menuDish>span b,.menuDish>strong{font-size:1.06em}
+  .menuDish>svg:last-child,.menuDrink>svg:last-child{display:none}
+  .menuDrink .dishArt{width:3.2em}
+  .menuDrink{gap:5px}
+  .menuDrink small{font-size:11px}
+  .till{grid-template-columns:.73fr 1fr 1fr 1fr}
+  .till>div{padding:9px 5px}
+  .till b{font-size:clamp(11px,3.3vw,15px)}
+  .mealBases,.mealExtras{gap:6px}
+  #mealPreview{padding:6px 10px;grid-template-columns:1fr 1.65fr;margin-bottom:10px}
+  #mealPreview .pair{padding:6px 0;font-size:.91em;gap:4px}
+  .mealInputs{grid-template-columns:minmax(0,1fr) 6.4em}
+  .mealEditor h3{font-size:1em}
+  .mealEditor .actions{bottom:-1px}
+  .mealBases button,.mealExtras button{font-size:14px}
+}
+@media(max-width:350px){
+  .mealExtras button,.mealBases button{font-size:12px}
+  .menuDish .dishArt{width:4.6em}
+  #mealPreview .pair{font-size:.84em}
+  .menuDrink .dishArt{width:2.5em}
+}
+@media(max-height:760px){
+  .mealBases .dishArt{width:3em}
+  #mealPreview .dishArt{max-width:106px}
+  .mealEditor h3{margin-top:.65em}
+  .mealExtras button{padding-block:5px}
+}
+</style>
+<style>/* Additional departments live in the same menu on every device. */
+.companyMenu .listBtn{gap:16px;justify-content:flex-start;text-align:left;white-space:normal;min-height:64px}
+.companyMenu .listBtn>span{display:grid;gap:3px;flex:1}
+.companyMenu small{font-family:Space,Arial,sans-serif;font-size:.88em;font-weight:500;line-height:1.35}
+.companyMenu .listBtn>svg:first-child,.companyMenu .chosen b{color:var(--gold)}
+.companyMenu .listBtn>svg:last-child{color:var(--soft)}
+#tabs button.moreTab{display:flex}
+#tabs button.moreTab>span{color:var(--gold);letter-spacing:1px}
+@media(min-width:761px){
+  #tabs{gap:clamp(12px,1.8vw,40px)}
+  #tabs .moreTab.active:not(.inCompany){color:var(--soft)}
+  #tabs .moreTab.active:not(.inCompany):after{display:none}
+  #tabs button{font-size:1em;gap:.45em}
+}
+@media(min-width:761px) and (max-width:1190px){
+  #tabs button svg{display:none}
+  #tabs button{font-size:.96em}
+  nav:has(#guideLink) #tabs{gap:1.25vw}
+}
+@media(min-width:761px) and (max-width:940px){
+  #tabs button:nth-child(n+5):not(.moreTab){display:none}
+  #tabs button.moreTab.active{color:var(--gold)}
+}
+@media(max-width:760px){
+  #tabs button.moreTab{min-width:0}
+  .companyMenu .listBtn{padding:.75em .2em}
+}
+</style>
+<script>window.licenses="Flywardly 0.6.0\nBabylon.js 8.56.2 is bundled, tree-shaken and minified for the globe.\n\n@babylonjs/core/license.md\n# Apache License 2.0 (Apache)\r\n\r\nApache License\r\nVersion 2.0, January 2004\r\n<http://www.apache.org/licenses/>\r\n\r\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\r\n\r\n## Definitions\r\n\r\n\"License\" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.\r\n\r\n\"Licensor\" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.\r\n\r\n\"Legal Entity\" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, \"control\" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.\r\n\r\n\"You\" (or \"Your\") shall mean an individual or Legal Entity exercising permissions granted by this License.\r\n\r\n\"Source\" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.\r\n\r\n\"Object\" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.\r\n\r\n\"Work\" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work (an example is provided in the Appendix below).\r\n\r\n\"Derivative Works\" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.\r\n\r\n\"Contribution\" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, \"submitted\" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Licensor for the purpose of discussing and improving the Work, but excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as \"Not a Contribution.\"\r\n\r\n\"Contributor\" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.\r\n\r\n## Grant of Copyright License\r\n\r\nSubject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.\r\n\r\n## Grant of Patent License\r\n\r\nSubject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted. If You institute patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Work or a Contribution incorporated within the Work constitutes direct or contributory patent infringement, then any patent licenses granted to You under this License for that Work shall terminate as of the date such litigation is filed.\r\n\r\n## Redistribution\r\n\r\nYou may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:\r\n\r\n1. You must give any other recipients of the Work or Derivative Works a copy of this License; and\r\n\r\n2. You must cause any modified files to carry prominent notices stating that You changed the files; and\r\n\r\n3. You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and\r\n\r\n4. If the Work includes a \"NOTICE\" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works, in at least one of the following places: within a NOTICE text file distributed as part of the Derivative Works; within the Source form or documentation, if provided along with the Derivative Works; or, within a display generated by the Derivative Works, if and wherever such third-party notices normally appear. The contents of the NOTICE file are for informational purposes only and do not modify the License. You may add Your own attribution notices within Derivative Works that You distribute, alongside or as an addendum to the NOTICE text from the Work, provided that such additional attribution notices cannot be construed as modifying the License.\r\n\r\nYou may add Your own copyright statement to Your modifications and may provide additional or different license terms and conditions for use, reproduction, or distribution of Your modifications, or for any such Derivative Works as a whole, provided Your use, reproduction, and distribution of the Work otherwise complies with the conditions stated in this License.\r\n\r\n## Submission of Contributions\r\n\r\nUnless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions. Notwithstanding the above, nothing herein shall supersede or modify the terms of any separate license agreement you may have executed with Licensor regarding such Contributions.\r\n\r\n## Trademarks\r\n\r\nThis License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.\r\n\r\n## Disclaimer of Warranty\r\n\r\nUnless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.\r\n\r\n## Limitation of Liability\r\n\r\nIn no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work (including but not limited to damages for loss of goodwill, work stoppage, computer failure or malfunction, or any and all other commercial damages or losses), even if such Contributor has been advised of the possibility of such damages.\r\n\r\n## Accepting Warranty or Additional Liability\r\n\r\nWhile redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License. However, in accepting such obligations, You may act only on Your own behalf and on Your sole responsibility, not on behalf of any other Contributor, and only if You agree to indemnify, defend, and hold each Contributor harmless for any liability incurred by, or claims asserted against, such Contributor by reason of your accepting any such warranty or additional liability.\r\n\n\n@babylonjs/core/NOTICE.md\nBabylon.js\nCopyright 2023 The Babylon.js team\n\nThe following components are included in this package:\n\nDraco Compression [v1.5.6](https://github.com/google/draco/tree/1.5.6)\nhttps://github.com/google/draco\nLicensed under the Apache 2.0 License\n\nBasis transcoder\nCopyright 2024 The Khronos Group (https://www.khronos.org/),\nLicensed under the Apache 2.0 license.\n\nGLSLang [v11.8.0](https://github.com/KhronosGroup/glslang/releases/tag/11.8.0)\nCopyright 2024 The Khronos Group (https://www.khronos.org/),\nLicensed under the Apache 2.0 license.\n\nTWGSL (https://github.com/BabylonJS/twgsl)\nCopyright 20221-2024 The Babylon.js team\nLicensed under the Apache 2.0 License\n\nmeshoptimizer (https://github.com/zeux/meshoptimizer)\nCopyright (c) 2016-2026 Arseny Kapoulkine\nLicensed under the MIT License\n\n\nworld-atlas/LICENSE\nCopyright 2013-2019 Michael Bostock\n\nPermission to use, copy, modify, and/or distribute this software for any purpose\nwith or without fee is hereby granted, provided that the above copyright notice\nand this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH\nREGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND\nFITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,\nINDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS\nOF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER\nTORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\nTHIS SOFTWARE.\n\n\ntopojson-client/LICENSE\nCopyright 2012-2019 Michael Bostock\n\nPermission to use, copy, modify, and/or distribute this software for any purpose\nwith or without fee is hereby granted, provided that the above copyright notice\nand this permission notice appear in all copies.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH\nREGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND\nFITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,\nINDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS\nOF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER\nTORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF\nTHIS SOFTWARE.\n\n\n@fontsource/space-grotesk/LICENSE\nCopyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n\n\n@fontsource/ibm-plex-mono/LICENSE\nCopyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ThinItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLight.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ExtraLightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Light.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-LightItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Regular.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Italic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Medium.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-MediumItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-SemiBoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-Bold.ttf: Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-BoldItalic.ttf: Copyright 2017 IBM Corp. All rights reserved.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded,\nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.\n"</script></head>
 <body class="atTitle">
 <section id="titleSky" aria-label="Flywardly">
 <h1 id="titleLogo" aria-label="Flywardly"></h1>
@@ -1269,8 +1450,10 @@ button:active:not(:disabled){filter:brightness(1.18)}
   function offer(s,api,r,a,craft) {
     const p=craft||(!r.type&&(a||s).planes.find(p=>p.id===r.plane));
     const t=api.model(r.type||p.type);
+    const cabin=!a&&p?.cabin?api.cabin(p):null;
     return {id:r.id,airline:a?.id||'player',plane:r.plane,type:t.id,
-      from:r.from||p.base,to:r.to,depart:r.depart,fare:r.fare,seats:t.seats,rep:(a||s).rep,
+      from:r.from||p.base,to:r.to,depart:r.depart,fare:r.fare,seats:cabin?.seats??t.seats,rep:(a||s).rep,
+      ...(cabin?{cabin,fares:api.fares(r)}:{}),
       segments:{Business:0,Leisure:0,Families:0},pax:0};
   }
   function applies(r,from,to) {
@@ -1292,17 +1475,55 @@ button:active:not(:disabled){filter:brightness(1.18)}
     return offers;
   }
 
+  // Within a mixed aircraft, each cabin competes for the SAME traveler pool
+  // as every other seat. Fold the results back into one market listing.
+  function allocate(m,offers) {
+    if(!offers.some(o=>o.cabin&&!o.settled))return allocateSeats(m,offers);
+    const expanded=[],classes=['economy','business','first'];
+    const long=clamp((m.km-500)/5000,0,1);
+    const appeal={
+      business:[1.56+.61*long,.44+.29*long,.21+.17*long],
+      first:[.73+1.05*long,.14+.22*long,.055+.08*long]
+    };
+    for(const o of offers){
+      if(!o.cabin||o.settled){expanded.push(o);continue}
+      o.parts=[];
+      for(const name of classes){
+        if(!o.cabin[name])continue;
+        const part={name,seats:o.cabin[name],pax:0,segments:{},depart:o.depart,
+          fare:o.fares[name]/(name==='first'?4:name==='business'?2:1),rep:o.rep,
+          appeal:appeal[name]};
+        // A small First cabin can sell out. Filling an entire aircraft with
+        // suites doesn't create an unlimited market of luxury buyers.
+        if(name==='first'){
+          const spaces=o.cabin.economy+2*o.cabin.business+4*o.cabin.first;
+          const excess=Math.max(0,4*o.cabin.first/spaces-.2);
+          part.appeal=part.appeal.map(value=>value/(1+.65*excess));
+        }
+        o.parts.push(part);
+        expanded.push(part);
+      }
+    }
+    allocateSeats(m,expanded);
+    for(const o of offers)if(o.parts&&!o.settled){
+      for(const part of o.parts){
+        o.pax+=part.pax;
+        for(const k of segments)o.segments[k]+=part.segments[k];
+      }
+    }
+    return offers;
+  }
   // A traveler can refuse all fares. On busy routes the competing offers
   // split each group by convenience, price and reputation. In thin markets
   // unwilling buyers stay home instead of filling the last flight by default.
-  function allocate(m,offers) {
+  function allocateSeats(m,offers) {
     const available={...m.segments};
     for(const o of offers){
       if(o.settled){
         for(const k of segments)available[k]=Math.max(0,available[k]-(o.segments?.[k]||0));
       }else{
         o.weights=preferences(o.depart/60,m.km);
-        for(let i=0;i<3;i++)o.weights[i]*=o.seats*Math.exp(
+        for(let i=0;i<3;i++)o.weights[i]*=o.seats*(o.appeal?.[i]??1)*Math.exp(
           ticketSensitivity[i]*(1-o.fare/m.fare)+brandSensitivity[i]*(o.rep-65));
       }
     }
@@ -1359,7 +1580,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
     for(const trip of offers)if(trip.settled)for(const k of segments)
       limits[k]=Math.max(0,limits[k]-(trip.segments?.[k]||0));
     const o=offers.at(-1);
-    return {pax:o.pax,segments:o.segments,limits};
+    return {pax:o.pax,segments:o.segments,limits,parts:o.parts,benchmark:m.fare};
   }
 
   const equip=(a,id)=>a.planes.find(p=>p.id===id);
@@ -1768,16 +1989,20 @@ button:active:not(:disabled){filter:brightness(1.18)}
       refresh(s);
     }
     function used(s) { return s.stock.slice(); }
-    function buyUsed(s,id,base = 'LHR') {
+    function buyUsed(s,id,base = 'LHR',layout) {
       if (s.over) return 'This airline has closed.';
       if (!s.bases.includes(base)) return 'Open a base here first.';
       const i = s.stock.findIndex(p => p.id === id);
       if (i < 0) return 'This listing is no longer available.';
       const {price,...aircraft} = s.stock[i];
+      const error=api.cabinError(aircraft.type,layout);
+      if(error)return error;
       if (s.cash < price) return 'Insufficient funds.';
       s.cash -= price;
       s.stock.splice(i,1);
-      s.planes.push({...aircraft,id:'FW-'+s.nextPlane++,base,leased:false,auto:s.autoService});
+      const p={...aircraft,id:'FW-'+s.nextPlane++,base,leased:false,auto:s.autoService};
+      if(layout?.business||layout?.first)p.cabin={business:layout.business,first:layout.first};
+      s.planes.push(p);
       return null;
     }
     function airborne(s,id) {
@@ -1884,11 +2109,19 @@ button:active:not(:disabled){filter:brightness(1.18)}
     }
     function failure(s,p,t,trip) {
       if (!trip.risk || roll(s,'repairSeed') >= trip.risk) return false;
-      const disruption = Math.round(trip.cost*.25);
-      const cost = failureCost(p,t,trip.cost);
+      // The trolley only opens after takeoff. Cancelled trips owe no meal costs.
+      const flyingCost=trip.cost-(trip.catering?.cost||0);
+      const disruption = Math.round(flyingCost*.25);
+      const cost = failureCost(p,t,flyingCost);
       const maintenance = cost - disruption;
       servicePlane(p,t);
       Object.assign(trip,{cancelled:true,pax:0,segments:{},revenue:0,cost,profit:-cost,maintenance,disruption});
+      if(trip.cabin){
+        trip.sold={economy:0,business:0,first:0};
+        trip.ticketRevenue=0;
+        trip.satisfaction=null;
+        delete trip.catering;
+      }
       s.today.maintenance += maintenance;
       s.today.disruption += disruption;
       s.today.cancelled++;
@@ -1904,6 +2137,300 @@ button:active:not(:disabled){filter:brightness(1.18)}
   else root.Workshop = Workshop;
 })(globalThis);
 </script>
+<script>// Prices and recipe costs are in cents. Round once per trip for the cash ledger.
+(function(root){
+  'use strict';
+  const bases={
+    dog:{name:'Hot dog',cost:115,taste:[.78,1,1.08],value:660},
+    wrap:{name:'Veg wrap',cost:155,taste:[1.19,.97,.71],value:780},
+    sweet:{name:'Sundae',cost:96,taste:[.56,1.08,1.29],value:520}
+  };
+  const extras={
+    pickle:{name:'Pickles',cost:15,taste:[.05,.11,-.04]},
+    mustard:{name:'Mustard',cost:10,taste:[.07,.05,-.09]},
+    cheese:{name:'Cheddar',cost:42,taste:[.02,.08,.14]},
+    onion:{name:'Onions',cost:12,taste:[-.11,.07,.02]},
+    chocolate:{name:'Chocolate',cost:30,taste:[.02,.08,.13]},
+    stars:{name:'Sprinkles',cost:18,taste:[-.04,.04,.16]}
+  };
+  const blank=()=>({flights:0,pax:0,revenue:0,cost:0,orders:0,score:0,items:[0,0,0,0]});
+  const defaults=()=>({
+    mode:'off',coffee:'paid',water:'free',
+    meals:[
+      {name:'Runway Relish',base:'dog',extras:['pickle','mustard'],price:650},
+      {name:'Cloud Nine',base:'sweet',extras:['chocolate','stars'],price:475}
+    ],today:blank(),history:[],reviews:[]
+  });
+  const cleanName=name=>String(name).replace(/[<>"&\x00-\x1f]/g,'').trim().slice(0,26);
+  function validMeal(m){
+    return !!m&&typeof m.name==='string'&&!!m.name&&cleanName(m.name)===m.name&&
+      typeof m.base==='string'&&Object.hasOwn(bases,m.base)&&Array.isArray(m.extras)&&m.extras.length<=4&&
+      new Set(m.extras).size===m.extras.length&&m.extras.every(k=>typeof k==='string'&&Object.hasOwn(extras,k))&&
+      Number.isInteger(m.price)&&m.price>=0&&m.price<=3000;
+  }
+  function validate(d){
+    const count=x=>Number.isSafeInteger(x)&&x>=0;
+    const validDay=t=>!!t&&['flights','pax','revenue','cost','orders','score'].every(k=>count(t[k]))&&
+      Array.isArray(t.items)&&t.items.length===4&&t.items.every(count);
+    return !!d&&['off','shop','plus','all'].includes(d.mode)&&['off','paid','free','sugar'].includes(d.coffee)&&
+      ['free','paid'].includes(d.water)&&Array.isArray(d.meals)&&d.meals.length===2&&d.meals.every(validMeal)&&
+      validDay(d.today)&&Array.isArray(d.history)&&d.history.length<=7&&d.history.every(t=>validDay(t)&&count(t.day))&&
+      Array.isArray(d.reviews)&&d.reviews.length<=18&&d.reviews.every(r=>!!r&&count(r.day)&&count(r.stars)&&r.stars<=5&&
+        ['from','to','id','comment'].every(k=>typeof r[k]==='string'&&r[k].length<200&&!/[<>"&\x00-\x1f]/.test(r[k])));
+  }
+  function init(s){
+    if(!s.catering)s.catering=defaults();
+    return s.catering;
+  }
+  function recipe(m){
+    const base=bases[m.base],taste=base.taste.slice();
+    let cost=base.cost,odd=0;
+    for(const k of m.extras){
+      const x=extras[k];cost+=x.cost;
+      // The occasional adventurous customer will still try a pickle sundae.
+      const strange=(k==='chocolate'||k==='stars')!==(m.base==='sweet');
+      if(strange)odd++;
+      for(let i=0;i<3;i++)taste[i]+=strange?-.27:x.taste[i];
+    }
+    const value=base.value+(cost-base.cost)*1.25-odd*100;
+    return {cost,odd,value,taste:taste.map(n=>Math.max(.15,n))};
+  }
+  function feedback(menu,meals,score,items,n){
+    const funny=meals.findIndex(m=>m.odd);
+    const lines=[];
+    if(menu.mode!=='all'&&menu.coffee==='sugar')lines.push('Free coffee. The sugar needed its own boarding pass.',
+      'I asked for two sugars. The crew offered a payment plan.',
+      'I smuggled a sugar cube in my sock. Worth every grain.');
+    if(menu.mode!=='all'&&menu.water==='paid')lines.push('I bought water. Can I keep the glass as an investment?',
+      'I paid for the water. Is the condensation on my window free?',
+      'Next time I’ll sit outside and catch a cloud.');
+    if(funny>=0){
+      const dish=menu.meals[funny];
+      lines.push(dish.base==='sweet'&&dish.extras.includes('pickle')?
+        'Pickles on a sundae. Finally, a dessert that bites back.':
+        'I tried '+dish.name+'. Was that a dare from the captain?',
+        'My '+dish.name+' tasted like a lost bet.',
+        'The pilot announced turbulence. I blamed “'+dish.name+'”.');
+    }
+    if(menu.mode!=='all'&&menu.meals.some((m,i)=>m.price>meals[i].value*1.6))
+      lines.push('At those prices I expected to take the trolley home.',
+        'I checked the menu twice. I thought those were the flight numbers.');
+    if(!lines.length){
+      if(menu.mode==='all')lines.push('Lunch was included. I panicked and put my wallet away.',
+        'My lunch was free. I checked the fine print for a chewing fee.');
+      if(menu.coffee==='free')lines.push('Three free coffees. I could have flown us here myself.',
+        'I was asleep at takeoff. This coffee has me awake until Thursday.');
+      for(const [i,dish] of menu.meals.entries()){
+        if(!items[i])continue;
+        if(dish.extras.includes('pickle'))lines.push('I booked the return flight just for the pickles.');
+        if(dish.extras.includes('onion'))lines.push('I had the onions. My seatmate requested an emergency exit.');
+        if(dish.extras.includes('stars'))lines.push('I counted more stars on my sundae than outside the window.');
+        if(dish.extras.includes('cheese'))lines.push('That cheddar was so sharp it should have gone in checked baggage.');
+        if(dish.extras.includes('mustard'))lines.push('I wore my best shirt. Now it’s my mustard shirt.');
+        if(dish.extras.includes('chocolate'))lines.push('My suitcase is still missing, but the chocolate has arrived.');
+        lines.push(dish.name+' deserves its own frequent flyer number.',
+          'Please send my compliments to whoever packed '+dish.name+'.');
+      }
+    }
+    if(!lines.length)lines.push('The trolley passed my seat faster than the plane passed the clouds.');
+    const recent=menu.reviews.slice(0,3).map(r=>r.comment);
+    for(let i=0;i<lines.length;i++){
+      if(!recent.slice(0,Math.min(3,lines.length-1)).includes(lines[(n+i)%lines.length])){
+        n+=i;break;
+      }
+    }
+    return {comment:lines[n%lines.length],stars:Math.min(5,Math.max(1,Math.round((score-30)/12)))};
+  }
+  function quote(s,f){
+    const menu=s.catering;
+    const empty={revenue:0,cost:0,profit:0,orders:0,score:75,comment:'',stars:0,items:[0,0,0,0]};
+    if(!menu||menu.mode==='off'||!f.pax||f.cancelled||f.charter)return empty;
+    const pax=f.pax,segments=f.segments||{},meals=menu.meals.map(recipe);
+    const premium=Math.min(pax,(f.sold?.business||0)+(f.sold?.first||0));
+    const included=menu.mode==='all'?pax:menu.mode==='plus'?premium:0;
+    const paid=pax-included;
+    const groups=[segments.Business||0,segments.Leisure||0,segments.Families||0];
+    const total=groups.reduce((a,b)=>a+b,0)||1;
+    if(!groups.some(Boolean))groups[1]=1;
+    const weights=[0,0],free=[0,0];
+    const appetite=Math.min(.91,.42+f.duration/1800);
+    // Each passenger can order one dish. Shared appetites prevent stacking
+    // two identical recipes from creating an extra cabin of demand.
+    for(let i=0;i<3;i++){
+      const offers=meals.map((m,j)=>{
+        const ratio=menu.meals[j].price/(m.value*[1.23,1,.82][i]);
+        return m.taste[i]/(1+ratio**3);
+      });
+      const base=meals[0].taste[i]+meals[1].taste[i];
+      for(let j=0;j<2;j++){
+        weights[j]+=groups[i]/total*offers[j]/(.64+offers[0]+offers[1]);
+        free[j]+=groups[i]/total*meals[j].taste[i]/base;
+      }
+    }
+    let revenue=0,cost=0,score=75,remainingPaid=paid,remainingIncluded=included;
+    const items=[0,0,0,0];
+    for(let j=0;j<2;j++){
+      const dish=menu.meals[j],m=meals[j];
+      const sold=Math.min(remainingPaid,Math.round(appetite*paid*weights[j]));
+      const served=Math.min(remainingIncluded,Math.round(.89*included*free[j]));
+      remainingPaid-=sold;remainingIncluded-=served;
+      items[j]=sold+served;
+      revenue+=sold*dish.price;
+      // Two percent of seats per dish are loaded as spare stock.
+      cost+=(items[j]+Math.ceil(.02*pax))*m.cost;
+      score+=paid/pax*Math.max(-12,Math.min(5,(1.1-dish.price/m.value)*7))-m.odd*5;
+    }
+    score+=included/pax*12;
+    if(menu.coffee!=='off'){
+      const charged=menu.coffee==='paid';
+      items[2]=Math.round(pax*.58-(charged?paid*.27:0));
+      cost+=items[2]*47;
+      if(charged)revenue+=Math.round(paid*.31)*300;
+      if(menu.coffee==='free')score+=4;
+      if(menu.coffee==='sugar'){
+        revenue+=Math.round(paid*.2)*200;
+        score-=10*paid/pax;
+      }
+    }
+    if(menu.water==='paid'){
+      items[3]=Math.round(paid*.26);
+      revenue+=items[3]*250;cost+=items[3]*32;score-=14*paid/pax;
+    }
+    // A meal service cannot make money by billing for included extras.
+    revenue=Math.round(revenue/100);cost=Math.round(cost/100);
+    score=Math.round(Math.max(0,Math.min(100,score)));
+    const n=Math.floor(s.time/1440)*3+String(f.id||'').split('').reduce((a,c)=>a*7+c.charCodeAt(0),0);
+    const review=feedback(menu,meals,score,items,n);
+    return {revenue,cost,profit:revenue-cost,orders:items.reduce((a,b)=>a+b,0),score,items,...review};
+  }
+  function record(s,f){
+    const q=f.catering;
+    if(!q||!q.stars||f.cancelled||!f.pax||f.charter)return;
+    const d=init(s),t=d.today;
+    t.flights++;t.pax+=f.pax;t.score+=q.score*f.pax;
+    for(const k of ['revenue','cost','orders'])t[k]+=q[k];
+    q.items.forEach((v,i)=>t.items[i]+=v);
+    d.reviews.unshift({day:Math.floor(s.time/1440)+1,from:f.from,to:f.to,id:f.id,comment:q.comment,stars:q.stars});
+    if(d.reviews.length>18)d.reviews.pop();
+  }
+  function midnight(s){
+    const d=init(s);
+    d.history.unshift({...d.today,day:Math.floor(s.time/1440)});
+    if(d.history.length>7)d.history.pop();
+    d.today=blank();
+  }
+  const api={init,validate,defaults,quote,record,midnight,bases,extras,recipe,validMeal,cleanName};
+  if(typeof module!=='undefined'&&module.exports)module.exports=api;
+  else root.Catering=api;
+})(globalThis);
+</script>
+<script>// Cabin layout, ticket prices and passenger experience. Counts of premium
+// seats determine capacity. Older aircraft without a layout are all Economy.
+(function(root) {
+  'use strict';
+  function Cabin(api) {
+    const presets={budget:[0,0],standard:[.125,0],premium:[.15,.05],luxury:[.175,.1]};
+    function cabinError(typeId,layout) {
+      const t=api.model(typeId);
+      if(!t)return 'Unknown aircraft model.';
+      if(layout===undefined)return null;
+      if(!layout||typeof layout!=='object'||Array.isArray(layout))return 'Invalid cabin layout.';
+      const {business,first}=layout;
+      if(!Number.isInteger(business)||!Number.isInteger(first)||business<0||first<0)
+        return 'Choose whole, non-negative seat counts.';
+      if(2*business+4*first>=t.seats)return 'Leave room for at least one Economy seat.';
+      return null;
+    }
+    function cabin(p) {
+      const total=api.model(p.type).seats;
+      const business=p.cabin?.business??0,first=p.cabin?.first??0;
+      const economy=total-2*business-4*first;
+      return {economy,business,first,seats:economy+business+first};
+    }
+    function layout(typeId,key) {
+      const n=api.model(typeId).seats;
+      const [b,f]=presets[key]||presets.budget;
+      return cabin({type:typeId,cabin:{business:Math.round(n*b),first:Math.round(n*f)}});
+    }
+    function install(p,layout) {
+      if(layout?.business||layout?.first)p.cabin={business:layout.business,first:layout.first};
+      else delete p.cabin;
+      return p;
+    }
+    function refitQuote(s,id,layout) {
+      const p=s.planes.find(a=>a.id===id),minutes=120;
+      const error=!p?'Aircraft not found.':cabinError(p.type,layout);
+      if(error)return {cost:0,minutes,error};
+      const current=cabin(p);
+      const proposed=cabin({type:p.type,cabin:layout});
+      const changed=2*Math.abs(current.business-(layout?.business??0))+4*Math.abs(current.first-(layout?.first??0));
+      if(!changed)return {cost:0,minutes,error:'This layout is already installed.'};
+      const cost=1500+changed*95;
+      const end=s.time+minutes,midnight=s.time-s.time%1440;
+      function unavailable() {
+        if(s.over)return 'This airline has closed.';
+        if(p.refitUntil>s.time)return 'A cabin refit is already in progress.';
+        if(Object.values(s.flown).some(f=>f.plane===id&&!f.cancelled&&f.depart+f.duration>s.time%1440))
+          return 'Wait for this aircraft to return.';
+        for(const r of s.routes){
+          if(r.plane!==id)continue;
+          const departure=midnight+r.depart;
+          if(!s.flown[r.id]&&departure>s.time){
+            if(r.charter&&r.pax>proposed.seats)return 'Too few seats for an upcoming charter.';
+            if(departure<end)return 'The refit needs two hours before the next departure.';
+          }
+          if(!r.charter&&departure+1440<end)return 'The refit overlaps an early flight tomorrow.';
+        }
+        if(s.cash<cost)return 'Insufficient funds.';
+        return null;
+      }
+      return {cost,minutes,error:unavailable()};
+    }
+    function refit(s,id,layout) {
+      const quote=refitQuote(s,id,layout);
+      if(quote.error)return quote.error;
+      const p=s.planes.find(a=>a.id===id);
+      install(p,layout);
+      p.refitUntil=s.time+quote.minutes;
+      s.cash-=quote.cost;
+      s.today.refits=(s.today.refits||0)+quote.cost;
+      s.today.cost+=quote.cost;
+      s.today.profit-=quote.cost;
+      return null;
+    }
+    function fares(r) {
+      return {economy:r.fare,business:r.businessFare??Math.min(9999,2*r.fare),
+        first:r.firstFare??Math.min(9999,4*r.fare)};
+    }
+    // Price comparisons are relative to the market, never the player's own
+    // Economy quote. Comfort matters more when the journey is longer.
+    function satisfaction(f,benchmark) {
+      if(!f.pax)return null;
+      const {economy,business,first}=f.sold;
+      const normalized=(economy*f.fares.economy+business*f.fares.business/2+
+        first*f.fares.first/4)/(f.pax*benchmark);
+      const value=Math.min(8,36*(1-normalized));
+      const comfort=(business*14+first*24)/f.pax*(1+Math.min(1,f.km/5500));
+      const service=.52*(f.catering.score-75);
+      return Math.max(0,Math.min(100,Math.round(75+value+comfort+service)));
+    }
+    function record(day,trip) {
+      if(trip.satisfaction==null)return;
+      day.scoreTotal=(day.scoreTotal||0)+trip.satisfaction*trip.pax;
+      day.rated=(day.rated||0)+trip.pax;
+      day.satisfaction=Math.round(day.scoreTotal/day.rated);
+    }
+    function reputation(day) {
+      if(!day.rated)return 0;
+      const score=day.satisfaction;
+      return score>=83?1:score<50?-2:score<66?-1:0;
+    }
+    return {install,satisfaction,record,reputation,methods:{cabinError,cabin,layout,refitQuote,refit,fares}};
+  }
+  if(typeof module!=='undefined'&&module.exports)module.exports=Cabin;
+  else root.Cabin=Cabin;
+})(globalThis);
+</script>
 <script>// Flywardly's deterministic, serializable simulation. One day is 1,440 hub minutes.
 (function (root) {
   'use strict';
@@ -1912,6 +2439,8 @@ button:active:not(:disabled){filter:brightness(1.18)}
   const {cities,city,pair} = node ? require('./network.js') : root.Network;
   const Market = node ? require('./market.js') : root.Market;
   const Workshop = node ? require('./workshop.js') : root.Workshop;
+  const Cabin = node ? require('./cabin.js') : root.Cabin;
+  const Catering = node ? require('./catering.js') : root.Catering;
   const difficultyOf = mode => ['relaxed','expert'].includes(mode) ? mode : 'standard';
   const types = [
     // ID, name, seats, km, km/h, purchase, daily rent, upkeep, trip base, per km, signing multiple
@@ -1944,6 +2473,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
       flown:{}
     };
     s.offers = makeOffers(s);
+    Catering.init(s);
     workshop.init(s);
     Market.init(s,Sim);
     return s;
@@ -1983,6 +2513,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
   // Legacy saves didn't record historical cash or valuation. Leave those unknown.
   function migrate(s) {
     s.difficulty = difficultyOf(s.difficulty);
+    Catering.init(s);
     workshop.init(s);
     s.bases ??= ['LHR'];
     for (const p of s.planes) p.base ??= 'LHR';
@@ -2042,6 +2573,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
     const free = [];
     for (let m = 0; m + length <= DAY; m += 30) {
       const tomorrow = !r.charter && (s.flown[r.id] || m <= now);
+      if(p.refitUntil>s.time-now+m+(tomorrow?DAY:0))continue;
       if (occupied.every(([a,b,once]) => (once && tomorrow) || m >= b || m + length <= a)) free.push(m);
     }
     return free;
@@ -2064,6 +2596,10 @@ button:active:not(:disabled){filter:brightness(1.18)}
     if (!c.km) return 'Choose a destination other than the departure airport.';
     if (c.km > t.range) return 'This destination is outside aircraft range.';
     if (!Number.isInteger(r.fare) || r.fare < 1 || r.fare > 9999) return 'Enter a whole fare from $1 to $9,999.';
+    for (const fare of [r.businessFare,r.firstFare]) {
+      if (fare!==undefined&&(!Number.isInteger(fare)||fare<1||fare>9999))
+        return 'Each premium fare must be a whole amount from $1 to $9,999.';
+    }
     if (!Number.isInteger(r.depart) || r.depart < 0 || r.depart % 30) return 'Select a departure time.';
     if (r.depart + duration(t,c) > DAY) return 'The aircraft must return by midnight.';
     if (!availability(s,r).includes(r.depart)) return 'This aircraft is already booked at that time.';
@@ -2074,6 +2610,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
     if (error) return error;
     const record = route(r.id || 'FW' + s.nextRoute++,r.plane,r.to,r.depart,r.fare);
     record.from = plane(s,r.plane).base;
+    for (const key of ['businessFare','firstFare']) if (r[key]!==undefined)record[key]=r[key];
     if (r.id) {
       s.routes[s.routes.findIndex(x => x.id === r.id)] = record;
       if (s.flown[r.id]) s.flown[r.id].edited = true;
@@ -2136,7 +2673,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
   function charterSlots(s,jobId,planeId) {
     const job = availableJob(s,jobId);
     const p = plane(s,planeId);
-    if (s.over || !job || !p || p.base !== job.from || job.pax > model(p.type).seats) return [];
+    if (s.over || !job || !p || p.base !== job.from || job.pax > Sim.cabin(p).seats) return [];
     return availability(s,{...job,plane:planeId,charter:true}).filter(m =>
       m > s.time % DAY && m >= job.start && m <= job.end);
   }
@@ -2179,6 +2716,7 @@ button:active:not(:disabled){filter:brightness(1.18)}
     if (s.over) return 'This airline has closed.';
     const p = plane(s,id);
     if (!p) return 'Aircraft not found.';
+    if (p.refitUntil>s.time) return 'Wait for the cabin refit to finish.';
     if (!s.bases.includes(code)) return 'Open a base here first.';
     if (p.base === code) return 'This aircraft is already based here.';
     if (s.routes.some(r => r.plane === id)) return 'Reassign or cancel this aircraft’s flights first.';
@@ -2188,21 +2726,25 @@ button:active:not(:disabled){filter:brightness(1.18)}
     p.base = code;
     return null;
   }
-  function acquire(s,typeId,leased = false,base = 'LHR') {
+  function acquire(s,typeId,leased = false,base = 'LHR',layout) {
     if (s.over) return 'This airline has closed.';
     if (!s.bases.includes(base)) return 'Open a base here first.';
     const t = model(typeId);
     if (!t) return 'Unknown aircraft model.';
+    const error=Sim.cabinError(typeId,layout);
+    if(error)return error;
     const cost = leased ? t.deposit : t.price;
     if (s.cash < cost) return 'Insufficient funds.';
     s.cash -= cost;
-    s.planes.push(Sim.setupPlane({id:'FW-' + s.nextPlane++,type:typeId,base,leased:!!leased},s.autoService));
+    const p=Sim.setupPlane({id:'FW-' + s.nextPlane++,type:typeId,base,leased:!!leased},s.autoService);
+    s.planes.push(cabins.install(p,layout));
     return null;
   }
   function release(s,id) {
     if (s.over) return 'This airline has closed.';
     const p = plane(s,id);
     if (!p) return 'Aircraft not found.';
+    if (p.refitUntil>s.time) return 'Wait for the cabin refit to finish.';
     if (s.routes.some(r => r.plane === id)) return 'Reassign or cancel this aircraft’s flights first.';
     s.cash += resale(s,id);
     s.planes.splice(s.planes.indexOf(p),1);
@@ -2237,7 +2779,8 @@ button:active:not(:disabled){filter:brightness(1.18)}
     const airframe = preview ? workshop.project(s,p,r.depart,tomorrow,r.id) : p;
     const cost = Sim.engineCost(airframe,t,c.km,event);
     const risk = workshop.risk(airframe);
-    const data = {...details(s,r),duration:duration(t,c),seats:t.seats,cost,
+    const cabin=Sim.cabin(p);
+    const data = {...details(s,r),duration:duration(t,c),seats:cabin.seats,cost,
       risk,efficiency:workshop.efficiency(airframe),cancelled:false,
       failureCost:risk ? workshop.failureCost(airframe,t,cost) : 0};
     if (r.charter) {
@@ -2245,11 +2788,28 @@ button:active:not(:disabled){filter:brightness(1.18)}
     }
     const draft = {...r,from:data.from,fare:Number.isFinite(r.fare) ? r.fare : c.fare};
     const forecast = c.km ? Market.forecast(s,Sim,draft,event,tomorrow) : {pax:0,segments:{}};
-    const load = Math.max(0,Math.min(t.seats,Math.round(forecast.pax*variation)));
-    const segments = split(forecast.segments,forecast.pax,load,forecast.limits);
-    const pax = Object.values(segments).reduce((a,b) => a+b,0);
-    const revenue = pax * draft.fare;
-    return {...data,pax,segments,revenue,profit:revenue-cost};
+    const fares=Sim.fares(draft),sold={economy:0,business:0,first:0};
+    const segments={Business:0,Leisure:0,Families:0};
+    let pax=0,ticketRevenue=0;
+    const parts=forecast.parts||[{name:'economy',seats:cabin.economy,pax:forecast.pax,segments:forecast.segments}];
+    for(const part of parts){
+      const load=Math.max(0,Math.min(part.seats,Math.round(part.pax*variation)));
+      const bookings=split(part.segments,part.pax,load,forecast.limits);
+      for(const [group,count] of Object.entries(bookings)){
+        segments[group]+=count;
+        if(forecast.limits)forecast.limits[group]-=count;
+        sold[part.name]+=count;
+      }
+      pax+=sold[part.name];
+      ticketRevenue+=sold[part.name]*fares[part.name];
+    }
+    const flight={...data,cabin,fares,sold,pax,segments,ticketRevenue};
+    flight.catering=Catering.quote(s,flight);
+    flight.satisfaction=cabins.satisfaction(flight,forecast.benchmark);
+    flight.revenue=ticketRevenue+flight.catering.revenue;
+    flight.cost+=flight.catering.cost;
+    flight.profit=flight.revenue-flight.cost;
+    return flight;
   }
   function info(s,r,preview = false) {
     const actual = s.flown[r.id], now = s.time % DAY;
@@ -2271,6 +2831,10 @@ button:active:not(:disabled){filter:brightness(1.18)}
       news.push(r.id+' cancelled. Emergency repairs and disruption cost $'+trip.cost.toLocaleString('en-US')+'.');
     } else {
       Sim.wear(p,t,trip.km);
+      if(!r.charter){
+        cabins.record(s.today,trip);
+        Catering.record(s,trip);
+      }
       s.today.flights++;
       s.today.seats += trip.seats;
     }
@@ -2293,9 +2857,10 @@ button:active:not(:disabled){filter:brightness(1.18)}
     t.profit -= charge;
     s.cash -= charge;
     workshop.midnight(s,news);
+    Catering.midnight(s);
     const load = t.pax / (t.seats || 1);
     const change = !t.flights ? -1 : load >= .85 ? 2 : load >= .75 ? 1 : load < .6 ? -2 : 0;
-    s.rep = Math.max(0,Math.min(100,s.rep + change));
+    s.rep = Math.max(0,Math.min(100,s.rep + change + cabins.reputation(t)));
     s.history.push({...t,day:day(s)-1,fixed:charge,cash:s.cash,value:value(s)});
     if (s.history.length > 120) s.history.shift();
     s.today = empty();
@@ -2334,7 +2899,8 @@ button:active:not(:disabled){filter:brightness(1.18)}
     create,createEmpty,day,model,city,fixed,resale,slots,validate,jobs,charterSlots,charter,
     save,remove,acquire,release,info,advance};
   const workshop = Workshop(Sim);
-  Object.assign(Sim,workshop.methods);
+  const cabins = Cabin(Sim);
+  Object.assign(Sim,workshop.methods,cabins.methods);
   if (node) module.exports = Sim;
   else root.Sim = Sim;
 })(globalThis);
@@ -2407,6 +2973,10 @@ button:active:not(:disabled){filter:brightness(1.18)}
       if(leg.km>t.range)continue;
       anyReachable=true;
       const r={...draft,plane:p.id};
+      if(p.id!==draft.plane){delete r.businessFare;delete r.firstFare}
+      for(const field of ['businessFare','firstFare']){
+        if(!Number.isInteger(r[field])||r[field]<1||r[field]>9999)delete r[field];
+      }
       const depart=departure(Sim.slots(s,r),draft.depart,now);
       if(depart==null)continue;
       r.depart=depart;
@@ -2431,7 +3001,9 @@ button:active:not(:disabled){filter:brightness(1.18)}
       const to=city.code;
       const fare=to===draft.to&&Number.isInteger(draft.fare)&&draft.fare>0&&draft.fare<=9999
         ?draft.fare:Sim.report(s,draft.from,to).fare;
-      return {city,...quote(s,{...draft,to,fare},locked)};
+      const candidate={...draft,to,fare};
+      if(to!==draft.to){delete candidate.businessFare;delete candidate.firstFare}
+      return {city,...quote(s,candidate,locked)};
     });
   }
   function sorted(rows,key,desc){
@@ -3113,6 +3685,7 @@ function emblem(){
   </svg>`;
 }
 const symbolPaths={
+  catering:'M3 2h2v3H3zM7 1h2v3H7zM11 2h2v3h-2zM1 7h17v1h1v5h-2v1h-3v2H3v-2H1zM14 9v3h3V9zM0 17h17v2H0z',
   markets:'M1 4h3v7h2V8h3V6h3v3h2V5h2V2h3v6h-2v3h-2v2h-4V9H9v2H7v3H4v2h15v2H1z',
   schedule:'M1 3h18v2H1zM2 7h6v3H2zM10 7h8v3h-8zM4 12h8v3H4zM14 12h4v3h-4zM1 17h18v1H1z',
   board:'M2 3h16v14H2zM4 5v2h12V5zM4 9v2h3V9zM9 9v2h7V9zM4 13v2h3v-2zM9 13v2h7v-2z',
@@ -3187,6 +3760,7 @@ function animateAirport(getTime){
 // package before presenting any imported text or writing to a slot.
 const Transfer=(()=>{
   const format='airline-save/1',limit=4*1024*1024;
+  const menu=typeof module!=='undefined'&&module.exports?require('./catering.js'):Catering;
   function encode(save){return JSON.stringify({format,save})}
   function decode(raw,sim){
     function check(ok){if(!ok)throw Error('Invalid airline backup')}
@@ -3210,6 +3784,7 @@ const Transfer=(()=>{
     check(typeof name==='string'&&name.length<=24&&typeof sound==='boolean'&&typeof compact==='boolean');
     for(const m of list(messages,80))check(typeof m.at==='string'&&typeof m.text==='string'&&m.at.length<64&&m.text.length<=1024);
     safe(s);
+    check(s.catering===undefined||menu.validate(s.catering));
     check(s.over===false&&Number.isSafeInteger(s.time)&&s.time>=0&&s.time<1e12);
     check(['relaxed','standard','expert'].includes(s.difficulty));
     numbers(s,'cash seed marketSeed stockSeed repairSeed pax rep');
@@ -3235,6 +3810,8 @@ const Transfer=(()=>{
         check(models.has(p.type)&&a.bases.includes(p.base)&&!fleet.has(p.id));
         check(player?/^(?:FW|SP)-\d+$/.test(p.id):new RegExp('^'+a.id+'-P\\d+$').test(p.id));
         numbers(p,'age cycles condition hours sinceOverhaul');
+        if(p.cabin!==undefined)check(p.cabin&&typeof p.cabin==='object'&&!Array.isArray(p.cabin)&&!sim.cabinError(p.type,p.cabin));
+        if(p.refitUntil!==undefined)check(Number.isSafeInteger(p.refitUntil)&&p.refitUntil>=0&&p.refitUntil<=s.time+120);
         fleet.set(p.id,p);
       }
       for(const r of list(a.routes,10000)){
@@ -3242,6 +3819,7 @@ const Transfer=(()=>{
         check(player?(r.charter?charter:service).test(r.id):new RegExp('^'+a.id+'-R\\d+$').test(r.id));
         check(Number.isInteger(r.depart)&&r.depart>=0&&r.depart<1440&&r.depart%30===0);
         numbers(r,r.charter?'revenue pax':'fare');
+        for(const price of [r.businessFare,r.firstFare])if(price!==undefined)check(Number.isInteger(price)&&price>=1&&price<=9999);
         routes.add(r.id);
       }
     }
@@ -3430,22 +4008,24 @@ function grid(cl,columns,rows,empty){
 }
 function draw(view=tab){
   if(tab==='map')window.Globe?.dispose();
-  document.body.classList.toggle('compact',compact||['map','markets','schedule','fleet'].includes(view)||(view==='finances'&&!state.guide));
+  document.body.classList.toggle('compact',compact||Object.hasOwn(departments,view)||['map','markets','schedule','fleet'].includes(view)||(view==='finances'&&!state.guide));
   if(tab!==view)clearToast();
   if(tab!==view||view==='board')window.scrollTo(0,0);
   tab=view;stats();controls();
   panel.scrollTop=0;panel.scrollLeft=0;
-  $('#tabs').innerHTML=Object.entries(tabs).map(([id,t])=>`<button class="${id===view?'active':''}" aria-pressed="${id===view}" data-go="${id}">${sym(id,22)}${t}</button>`).join('');
-  $('nav').dataset.section=tabs[view];
-  const more=Object.keys(tabs).slice(4).includes(view);
-  $('#tabs').insertAdjacentHTML('beforeend',btn('more','<span aria-hidden="true">•••</span>'+(more?tabs[view]:'More'),'moreTab'+(more?' active':'')));
+  renderNavigation(view);
   const buy=tab==='fleet'||tab==='charters'||!state.planes.length;
   const action=$('#mainAction');
   action.innerHTML=sym('plus')+(buy?'Get aircraft':'Plan flight');
   action.dataset.go=buy?'shop':'plan';
   if(view==='map'){action.innerHTML=sym('map')+'My bases';action.dataset.go='directory'}
   if(view==='markets'){action.innerHTML=sym('fleet')+'Airlines';action.dataset.go='rivals'}
-  ({board,schedule,finances,map:routeMap,markets:marketsView,fleet,charters})[tab]();
+  if(Object.hasOwn(departments,tab)){
+    const section=departments[tab];
+    action.innerHTML=sym(tab)+section.action;
+    action.dataset.go=section.go;
+  }
+  renderSection();
   updateGuide();
 }
 function board(){
@@ -3471,15 +4051,17 @@ function fleet(){
   const rows=filteredFleet();
   panel.innerHTML=fleetTools()+filterControls()+grid('fleet',['Aircraft','Registration','Base','Condition','Daily cost','Schedule',''],rows.map(({p})=>{
     const t=Sim.model(p.type),routes=state.routes.filter(r=>r.plane===p.id);
-    return `<button class="row" data-go="aircraft:${p.id}"><div class="model">${planeImg(t.id)}${t.name}</div><div>${p.id} <small>${p.leased?'Leased':'Owned'}</small></div><div class="mono">${p.base}</div><div>${gauge(p)}<small class="serviceStatus">${p.auto?'Auto':p.condition<80?'Service due':'Manual'}</small></div><div>${money(t.upkeep+(p.leased?t.lease:0))}</div><div>${routes.length?routes.map(r=>r.to).join(' · '):'Available'}</div><div class="go">${sym('right',16)}</div></button>`;
+    return `<button class="row" data-go="aircraft:${p.id}"><div class="model">${planeImg(t.id)}<span>${t.name}<small class="serviceStatus">${Sim.cabin(p).seats} seats</small></span></div><div>${p.id} <small>${p.leased?'Leased':'Owned'}</small></div><div class="mono">${p.base}</div><div>${gauge(p)}<small class="serviceStatus">${p.auto?'Auto':p.condition<80?'Service due':'Manual'}</small></div><div>${money(t.upkeep+(p.leased?t.lease:0))}</div><div>${CabinUI.refitTime(p)||(routes.length?routes.map(r=>r.to).join(' · '):'Available')}</div><div class="go">${sym('right',16)}</div></button>`;
   }),state.planes.length?'No aircraft match these filters.':'Your hangar is empty. Choose Get aircraft to buy or lease a plane.');
   attachFilters();
 }
 function aircraft(id){
   const p=plane(id),t=type(id),rs=state.routes.filter(r=>r.plane===id);
-  show(t.name+' · '+id,`${bay(t)}
-    ${pair(t.seats+' seats · '+num(t.range)+' km range',p.leased?'Leased':'Owned')}
+  const seats=Sim.cabin(p).seats;
+  show(t.name+' · '+id,`${bay(t,seats)}
+    ${pair(seats+' seats · '+num(t.range)+' km range',p.leased?'Leased':'Owned')}
     ${pair('Home base',airportName(p.base))}${pair('Daily upkeep',money(t.upkeep))}${p.leased?pair('Daily lease',money(t.lease)):''}
+    ${CabinUI.link(p)}
     ${btn('care:'+id,'Maintenance '+gauge(p)+sym('right',14),'listBtn serviceLink')}
     <h3>Daily schedule</h3>${rs.map(r=>btn('flight:'+r.id,clock(r.depart)+' – '+clock(r.depart+Sim.info(state,r,true).duration)+' &nbsp; '+Sim.city(r.to).city+(r.charter?' · Charter':'')+sym('right',16),'listBtn')).join('')||'<p>This plane has no flights.</p>'}
     ${state.bases.length>1?btn('transfer:'+id,'Transfer to another base '+sym('right',16),'listBtn',!!rs.length):''}
@@ -3504,7 +4086,7 @@ function charters(){
 }
 function job(id){
   const j=Sim.jobs(state).find(j=>j.id===id);
-  const planes=state.planes.filter(p=>Sim.charterSlots(state,id,p.id).length).sort((a,b)=>type(a.id).seats-type(b.id).seats);
+  const planes=state.planes.filter(p=>Sim.charterSlots(state,id,p.id).length).sort((a,b)=>Sim.cabin(a).seats-Sim.cabin(b).seats);
   show('Charter · '+j.client,`${pair(Sim.city(j.from).city+' ⇄ '+Sim.city(j.to).city,j.pax+' travelers')}${pair('Departure window',clock(j.start)+' – '+clock(j.end))}${pair('Guaranteed payout',money(j.revenue))}
   ${!planes.length?'<p>No aircraft at '+j.from+' has enough seats, range and free time for this job. You can add a plane or reschedule a daily flight.</p>'+btn('shop:'+j.from,'Aircraft market','primary'):`
     <div class="form"><label>Aircraft<select id="air">${planeOptions(planes)}</select></label><label>Departure<select id="depart"></select></label></div>
@@ -3549,9 +4131,11 @@ function confirmAircraft(model,lease){
   show((lease?'Lease ':'Buy ')+t.name+'?',`<div class="hangar">${planeImg(t.id)}</div>
   ${pair('Delivery base',airportName(shopBase))}
   ${pair('Due now',money(cost))}${pair('Daily aircraft cost',money(t.upkeep+(lease?t.lease:0)))}
+  ${CabinUI.editor()}
   <p class="rangeNote ${reachable(shopBase,t).length?'':'warn'}">${reachText(shopBase,t)}</p>
   <p>${lease?'The sign-on fee is non-refundable. You can return the aircraft when its schedule is clear.':'Resale starts at 75% and falls with age, flying hours and wear.'}</p>
   <div class="actions">${btn('shop:'+shopBase,'Back','secondary')}${btn((lease?'rent:':'own:')+model,'Confirm','primary',state.cash<cost)}</div>`);
+  CabinUI.mount(t,shopBase);
 }
 function transfer(id,target){
   const p=plane(id),t=type(id),choices=state.bases.filter(b=>b!==p.base);
@@ -3800,10 +4384,15 @@ function drawChart(){
 }
 function finances(){
   const servicing=Sim.autoCost(state),fixed=Sim.fixed(state)+servicing, t=state.today, forecast=projectedProfit();
+  const trolley=state.catering?.today||{revenue:0,cost:0};
   const costs=state.bases.reduce((v,k)=>v+Sim.city(k).upkeep,0);
   panel.innerHTML=`<section class="summary">
-    <article><h2>Today so far</h2>${pair('Ticket & charter revenue',money(t.revenue))}${pair('Flight costs',money(t.cost-t.maintenance-t.disruption))}${pair('Maintenance',money(t.maintenance))}${pair('Disruption · '+t.cancelled+' cancelled',money(t.disruption))}${pair('Before bills',profit(t.profit))}</article>
-    <article><h2>End of day forecast</h2>${pair('Before bills',money(forecast))}${pair('Midnight costs',money(fixed))}${pair('Net profit',profit(forecast-fixed))}</article>
+    <article><h2>Today so far</h2>${pair('Tickets & charters',money(t.revenue-trolley.revenue))}${pair('Flight costs',money(t.cost-t.maintenance-t.disruption-trolley.cost-(t.refits||0)))}
+    ${t.refits?pair('Cabin refits',money(t.refits)):''}
+    ${trolley.flights?pair('Onboard sales',money(trolley.revenue))+pair('Catering costs',money(trolley.cost)):''}
+    ${pair('Maintenance',money(t.maintenance))}${pair('Disruption · '+t.cancelled+' cancelled',money(t.disruption))}${pair('Before bills',profit(t.profit))}</article>
+    <article><h2>End of day forecast</h2>${pair('Before bills',money(forecast))}${pair('Midnight costs',money(fixed))}${pair('Net profit',profit(forecast-fixed))}
+    <h3>Passenger experience</h3>${pair('Satisfaction',t.rated?t.satisfaction+' / 100':'No ratings yet')}${btn('catering','Menu & reviews '+sym('right',14),'listBtn')}</article>
     <article><h2>Midnight costs</h2>${pair('Auto service estimate',money(servicing))}${pair('Airport bases',money(costs))}${pair('Upkeep',money(state.planes.reduce((v,p)=>v+type(p.id).upkeep,0)))}${pair('Leases',money(state.planes.reduce((v,p)=>v+(p.leased?type(p.id).lease:0),0)))}</article>
   </section>
   <div class="valuation"><div>${icon('cash',29)} Company value <strong class="mono">${money(Sim.value(state))}</strong></div><p>Cash plus the resale value of owned aircraft</p>${btn('rivals','Compare airlines '+sym('right',14))}</div>
@@ -4116,8 +4705,8 @@ function gauge(p){
 function shopTabs(used){
   return `<div class="shopTabs">${btn('compare','New & lease',used?'':'selected')}${btn('used','Second-hand · '+Sim.used(state).length,used?'selected':'')}</div>`;
 }
-function bay(t){
-  return `<div class="hangar bay"><small>${num(t.range)} km · ${t.seats} seats</small>${planeImg(t.id)}</div>`;
+function bay(t,seats=t.seats){
+  return `<div class="hangar bay"><small>${num(t.range)} km · ${seats} seats</small>${planeImg(t.id)}</div>`;
 }
 let stockSort='price';
 function usedShop(){
@@ -4151,9 +4740,11 @@ function inspectUsed(id){
     ${pair('Hours since overhaul',num(h.sinceOverhaul))}${pair('Daily upkeep',money(t.upkeep))}
     ${pair('New price / resale today',money(t.price)+' / '+money(h.resale))}
     <p class="rangeNote">Delivery to ${airportName(shopBase)}. ${reachText(shopBase,t)}</p>
+    ${CabinUI.editor()}
     ${h.service?`<label class="fixNow"><input type="checkbox" id="fixNow">Service to 93% on delivery · ${money(h.service)}</label>`:''}
     ${pair('Asking price',money(h.price))}
     <div id="usedCash"></div><div class="actions">${btn('used','Back','secondary')}${btn('purchase:'+id,'Buy aircraft','primary')}</div>`,true);
+  CabinUI.mount(t,shopBase);
   const quote=()=>{
     const cost=h.price+($('#fixNow')?.checked?h.service:0);
     $('#usedCash').innerHTML=pair('Cash after purchase',money(state.cash-cost));
@@ -4167,7 +4758,7 @@ function inspectUsed(id){
 function purchaseUsed(id){
   const service=$('#fixNow')?.checked,h=Sim.health(state,id);
   if(!h||state.cash<h.price+(service?h.service:0))return inspectUsed(id);
-  const err=Sim.buyUsed(state,id,shopBase);
+  const err=Sim.buyUsed(state,id,shopBase,CabinUI.current());
   if(err)return done(err);
   const p=state.planes.at(-1);
   hub=shopBase;
@@ -4206,6 +4797,7 @@ function serviceDesk(id){
     <div class="actions">${btn('workshop','All aircraft','secondary')}${btn('aircraft:'+id,'Aircraft details','secondary')}</div>`,true);
 }
 function hangarActions(action,id,arg){
+  if(CabinUI.action(action,id))return true;
   switch(action){
     case 'fleetUsed':shopBase=hub;usedShop();break;
     case 'used':usedShop();break;
@@ -4229,6 +4821,418 @@ function hangarActions(action,id,arg){
     }
     case 'complete':done(Sim.maintain(state,id,arg),id+(arg==='service'?' serviced.':' overhauled.'),'fleet');break;
     default:return false;
+  }
+  return true;
+}
+</script>
+<script>'use strict';
+// A single modal owns the draft. Only purchase or refit confirmation writes it.
+const CabinUI=(()=>{
+  const names={economy:'Economy',business:'Business',first:'First'};
+  const presets={budget:'Budget',standard:'Standard',premium:'Premium',luxury:'Luxury'};
+  const premiums=['business','first'];
+  const current=()=>Object.fromEntries(premiums.map(k=>[k,+$('#seat-'+k).value]));
+  const mix=c=>Object.keys(names).filter(k=>c[k]).map(k=>c[k]+' '+names[k]).join(' · ');
+  function preset(type,c){
+    return Object.keys(presets).find(k=>{
+      const v=Sim.layout(type,k);
+      return v.business===c.business&&v.first===c.first;
+    });
+  }
+  // One glyph per seat. Premium rows have extra pitch while the two halves
+  // of the cabin stay aligned on either side of the aisle.
+  function seatMap(t,c){
+    const across=t.seats<=42?4:t.seats<=160?6:t.seats<=240?8:10;
+    const sections=[['first',4],['business',2],['economy',1]].filter(([k])=>c[k]);
+    const units=sections.reduce((n,[k,w])=>n+w*Math.ceil(c[k]/across),0);
+    const step=384/units;
+    let x=58;
+    const grid=sections.map(([key,w])=>{
+      const pitch=w*step,rows=Math.ceil(c[key]/across);
+      const h=64/across;
+      let d='';
+      for(let i=0;i<c[key];i++){
+        const side=i%across;
+        const left=x+Math.floor(i/across)*pitch+1;
+        const top=14+side*h+(side>=across/2?10:0);
+        const width=pitch-2;
+        d+='M'+left.toFixed(1)+' '+top.toFixed(1)+'h'+width.toFixed(1)+'v'+(h-1.6).toFixed(1)+'h-'+width.toFixed(1)+'z';
+      }
+      x+=pitch*rows;
+      return '<path class="seat-'+key+'" d="'+d+'"/>';
+    }).join('');
+    return `<svg class="seatMap" viewBox="0 0 510 100" role="img" aria-label="Seat plan · ${mix(c)}" shape-rendering="crispEdges">
+      <path fill="#8ca7c4" d="M5 43h6V33h8v-9h11v-7h14v-5h12V7h397v6h12v6h12v9h12v9h10v7h6v14h-6v8h-10v9h-12v9h-12v6h-12v6H56v-4H44v-5H30v-7H19v-9h-8V61H5Z"/>
+      <path fill="#e1edf0" d="M5 41h6V31h8v-9h11v-7h14v-5h12V5h397v6h12v6h12v9h12v9h10v7h6v12h-6v8h-10v9h-12v9h-12v6h-12v6H56v-4H44v-5H30v-7H19v-9h-8V57H5Z"/>
+      <path fill="#2b4d6c" d="M18 45h7V35h6v-8h8v18H18zm0 8h21v18h-8v-8h-6V54h-7z"/>
+      <path fill="#10243b" d="M53 11h395v78H53z"/>
+      <path stroke="#496987" stroke-width="2" stroke-dasharray="6 4" d="M57 50H444"/>
+      <path fill="#cf5653" d="M462 18h10v62h-10zM478 30h6v37h-6z"/>
+      ${grid}</svg>`;
+  }
+  function editor(delivery=true){
+    return `<details class="cabinEditor" ${delivery?'':'open'}>
+      <summary>Cabin layout <span id="layoutSummary"></span></summary>
+      <div class="cabinPanel">
+        <div class="cabinPresets">${Object.entries(presets).map(([k,v])=>'<button data-layout="'+k+'">'+v+'</button>').join('')}</div>
+        <div id="seatPlan"></div>
+        <div id="seatNumbers" aria-live="polite"></div>
+        ${premiums.map(k=>`<div class="seatAdjust">
+          <label for="seat-${k}">${names[k]}</label>
+          <button aria-label="Remove one ${names[k]} seat" data-step="-1">−</button>
+          <input type="range" min="0" step="1" id="seat-${k}">
+          <button aria-label="Add one ${names[k]} seat" data-step="1">+</button>
+        </div>`).join('')}
+        <p class="caption">One Business seat takes two Economy spaces. First takes four. Keep at least one Economy seat. ${delivery?'Your layout is included at delivery.':''}</p>
+        <label class="trialRoute">Try a route<select id="trialCity"></select></label>
+        <div id="trialSales"></div>
+      </div>
+    </details>`;
+  }
+  function sample(t,base,c){
+    const to=$('#trialCity').value;
+    if(!to)return '';
+    // This is a market example. No plane, route or booking is added to the save.
+    const demo=Sim.setupPlane({id:'trial',type:t.id,base,cabin:c});
+    const trial={...state,planes:[...state.planes,demo]};
+    const length=Sim.duration(t,Sim.pair(base,to));
+    const depart=Math.min(540,1440-length);
+    const fare=Sim.report(state,base,to).fare;
+    const a=Sim.info(trial,{from:base,to,plane:demo.id,depart,fare},true);
+    if(!a?.sold)return '';
+    return `<div class="trialStats">${pair('Ticket estimate',money(a.ticketRevenue))}
+      ${classBookings(a)}
+      <p class="caption">Sample ${base} ⇄ ${to} at ${clock(depart)}${depart<=minute()?' tomorrow':''} with standard fares. Extra flight, ignoring your timetable.</p></div>`;
+  }
+  function mount(t,base,p){
+    const root=$('.cabinEditor');
+    const original=p?Sim.cabin(p):Sim.layout(t.id,'budget');
+    const inputs=Object.fromEntries(premiums.map(k=>[k,$('#seat-'+k)]));
+    const cities=reachable(base,t).filter(c=>Sim.duration(t,Sim.pair(base,c.code))<=1440);
+    const route=state.routes.find(r=>r.plane===p?.id&&!r.charter);
+    const preferred=route?.to||(base==='LHR'?(t.seats<=42?'EDI':t.seats<=90?'CDG':'FCO'):cities[0]?.code);
+    $('#trialCity').innerHTML=cities.map(c=>option(c.code,airportName(c.code),c.code===preferred)).join('');
+    $('.trialRoute').hidden=!cities.length;
+    function refresh(){
+      const split=current(),layout=Sim.cabin({type:t.id,cabin:split}),key=preset(t.id,layout);
+      for(const k of premiums){
+        const field=inputs[k];
+        const max=layout[k]+Math.floor((layout.economy-1)/(k==='first'?4:2));
+        field.max=max;
+        field.disabled=max===0;
+        field.previousElementSibling.disabled=layout[k]===0;
+        field.nextElementSibling.disabled=layout[k]===max;
+      }
+      for(const button of root.querySelectorAll('[data-layout]'))button.setAttribute('aria-pressed',String(button.dataset.layout===key));
+      $('#layoutSummary').textContent=(presets[key]||'Custom')+' · '+layout.seats+' seats';
+      $('#seatPlan').innerHTML=seatMap(t,layout);
+      $('#seatNumbers').innerHTML=Object.entries(names).map(([k,name])=>'<span class="seat-'+k+'">'+name+' <b>'+layout[k]+'</b></span>').join('');
+      if(root.open)$('#trialSales').innerHTML=sample(t,base,split);
+      if(p){
+        const q=Sim.refitQuote(state,p.id,split);
+        const same=original.business===layout.business&&original.first===layout.first;
+        $('#refitQuote').innerHTML=same?'<p class="caption">Select a different layout to quote the work.</p>':
+          pair('Refit · '+duration(q.minutes),money(q.cost))+(q.error?'<p class="warn">'+q.error+'</p>':pair('Cash after refit',money(state.cash-q.cost)));
+        $('#refitConfirm').disabled=same||!!q.error;
+      }
+    }
+    function apply(layout){
+      for(const k of premiums){
+        inputs[k].max=t.seats;inputs[k].value=layout[k];
+      }
+      refresh();
+    }
+    root.onclick=e=>{
+      const button=e.target.closest('button');
+      if(!button)return;
+      if(button.dataset.layout)return apply(Sim.layout(t.id,button.dataset.layout));
+      if(button.dataset.step){
+        const field=button.parentElement.querySelector('input');
+        field.value=+field.value+Number(button.dataset.step);refresh();
+      }
+    };
+    root.oninput=refresh;
+    root.ontoggle=()=>{if(root.isConnected&&root.open)refresh()};
+    apply(original);
+  }
+  function refit(id){
+    const p=plane(id),t=type(id);
+    show('Refit · '+id,`<p>${t.name} · ${mix(Sim.cabin(p))}</p>
+      ${editor(false)}
+      <div id="refitQuote"></div>
+      <div class="actions">${btn('aircraft:'+id,'Back','secondary')}<button id="refitConfirm" class="primary" data-go="refitConfirm:${id}">Start refit</button></div>`,true);
+    mount(t,p.base,p);
+  }
+  function refitTime(p){
+    return p.refitUntil>state.time?'Refit until '+clock(p.refitUntil%1440)+(Math.floor(p.refitUntil/1440)>Math.floor(state.time/1440)?' tomorrow':''):'';
+  }
+  function link(p){
+    return btn('cabin:'+p.id,'<span>Cabin layout<small>'+mix(Sim.cabin(p))+'</small></span><strong>'+(refitTime(p)||'Refit')+'</strong>'+sym('right',14),'listBtn cabinLink');
+  }
+  function action(a,id){
+    if(a==='cabin')refit(id);
+    else if(a==='refitConfirm'){
+      const err=Sim.refit(state,id,current());
+      done(err,id+' · '+refitTime(plane(id))+'.','fleet');
+    }else return false;
+    return true;
+  }
+  function classBookings(a){
+    if(!a?.sold||!a.cabin||!a.fares||a.charter)return '';
+    return '<div class="classBookings">'+Object.keys(names).filter(k=>a.cabin[k]).map(k=>
+      '<div><span class="seat-'+k+'">'+names[k]+'</span><b>'+a.sold[k]+' / '+a.cabin[k]+'</b><small>'+money(a.fares[k])+'</small></div>').join('')+'</div>';
+  }
+  function forecast(a){
+    if(a.charter)return '';
+    return ((a.cabin?.business||a.cabin?.first)?classBookings(a):'')+
+      (a.catering?.orders||a.catering?.cost?pair('Onboard net · included below',profit(a.catering.profit)):'')+
+      (a.pax&&Number.isFinite(a.satisfaction)?pair('Satisfaction',Math.round(a.satisfaction)+' / 100'):'');
+  }
+  function priceInputs(r,refresh){
+    const c=Sim.cabin(plane(r.plane)),keys=premiums.filter(k=>c[k]);
+    const box=$('#premiumPrices');
+    $('#baseFareLabel').textContent=keys.length?'Economy ($)':'Fare ($)';
+    if(!keys.length){box.innerHTML='';return}
+    const open=box.querySelector('details')?.open;
+    const fares=Sim.fares(r);
+    const label=keys.map(k=>names[k]+' '+(Number.isFinite(fares[k])?money(fares[k]):'—')).join(' · ');
+    const key=r.plane+'-'+r.to;
+    if(box.dataset.key!==key||!box.children.length){
+      box.dataset.key=key;
+      box.innerHTML=`<details ${open?'open':''}><summary></summary>
+        <div class="premiumFields">${keys.map(k=>`<label>${names[k]} ($)<input type="number" inputmode="numeric" id="${k}Fare" step="1" min="1" max="9999"></label>`).join('')}</div>
+        <p class="caption">Empty fares follow Economy. Business costs 2× and First 4×, up to $9,999. Adjust them to see demand.</p>
+      </details>`;
+      for(const k of keys){
+        const input=$('#'+k+'Fare');
+        input.oninput=()=>{
+          if(input.value==='')delete draft[k+'Fare'];
+          else draft[k+'Fare']=input.valueAsNumber;
+          refresh();
+        };
+      }
+    }
+    box.querySelector('summary').textContent=label;
+    for(const k of keys){
+      const input=$('#'+k+'Fare');
+      if(document.activeElement!==input)input.value=r[k+'Fare']??'';
+      input.placeholder=Number.isFinite(fares[k])?String(fares[k]):'';
+    }
+  }
+  function resetFares(r){
+    delete r.businessFare;
+    delete r.firstFare;
+  }
+  return {editor,mount,current,link,refitTime,action,priceInputs,resetFares,forecast};
+})();
+</script>
+<script>'use strict';
+// Food illustrations use the same integer grid in the editor and on the menu.
+function dishArt(meal){
+  const base=meal.base;
+  let art='';
+  const box=(x,y,w,h,color)=>{art+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="#'+color+'"/>'};
+  function round(x,y,w,h,color){
+    box(x+3,y,w-6,h,color);box(x+1,y+1,w-2,h-2,color);box(x,y+3,w,h-6,color);
+  }
+  round(3,25,48,9,'0a1830');
+  round(2,23,48,9,'6599ba');round(2,21,48,9,'b7dbed');round(5,22,42,6,'e0f6ff');
+  if(base==='sweet'){
+    box(20,25,14,2,'648bac');box(21,24,12,2,'def4fb');box(25,21,4,4,'a6d9eb');
+    round(11,10,14,10,'ff807e');round(14,9,10,5,'ffd3bc');
+    round(27,8,15,12,'e56777');round(30,8,10,7,'ffc2a6');
+    round(18,4,16,15,'ffc96c');round(20,3,13,12,'fff4bf');box(24,2,4,2,'f84f4f');
+    box(10,16,33,3,'f3fcff');box(12,19,29,2,'8bcae6');box(15,21,22,2,'5c9cc5');
+    box(20,23,13,1,'3879ae');box(16,19,5,2,'cbeef9');
+  }else if(base==='wrap'){
+    round(7,12,38,14,'be722e');round(7,10,38,13,'edb15b');
+    round(9,9,36,10,'fff0b8');round(6,9,37,8,'4a913b');
+    for(let i=0;i<6;i++)round(7+i*6,7+i%2,7,9,i%2?'9cd653':'68c857');
+    for(let i=0;i<3;i++)round(9+11*i,9,8,7,'ed5b44');
+    box(10,16,33,6,'ffd986');box(13,16,27,3,'fff2c9');
+    for(let i=0;i<4;i++)box(13+i*7,20,3,2,'cd914a');
+  }else if(base==='dog'){
+    round(5,7,42,19,'9d4e27');round(6,6,40,17,'e08a31');round(7,6,38,9,'ffc459');
+    box(11,7,30,2,'ffed99');round(3,10,46,11,'97322c');round(4,10,44,8,'da4b2c');
+    box(7,11,38,2,'ff8650');round(5,17,42,8,'f9a335');round(7,17,38,6,'ffd673');
+    for(let i=0;i<5;i++)box(11+6*i,19+i%2,3,1,'fff4bb');
+  }else if(base==='coffee'){
+    round(32,9,10,12,'89b6d6');round(34,12,5,6,'142c43');
+    round(13,9,22,17,'79bed4');box(13,9,20,13,'e6f4f3');box(16,14,14,5,'3480c1');
+    box(18,15,6,1,'86d6fc');box(15,9,18,3,'874a2f');box(18,9,12,2,'522d2d');
+    for(const x of [19,26]){box(x,5,2,3,'acd4ec');box(x+1,2,2,3,'e8faff')}
+    box(36,23,5,5,'c5dfe6');box(35,22,5,4,'fff');
+  }else if(base==='water'){
+    round(21,4,9,7,'a6d7f0');box(20,3,11,4,'4186d2');
+    round(16,9,19,19,'73c2e3');round(17,11,16,15,'298be0');box(16,15,19,6,'e7f7ff');
+    box(19,12,2,13,'aff1ff');box(27,17,4,2,'449beb');
+  }
+  const up=base==='sweet'?-4:0;
+  for(const key of meal.extras||[]){
+    if(key==='mustard'||key==='chocolate'){
+      const color=key==='mustard'?'ffe52c':'682d25',offset=key==='mustard'?0:3;
+      for(let i=0;i<16;i++)box(10+i*2,up+11+offset+Math.abs(i%6-3),2,2,color);
+    }
+    if(key==='pickle')for(const x of [12,22,32]){
+      round(x,up+8,8,7,'41732e');box(x+1,up+9,6,4,'88c939');box(x+3,up+10,2,2,'e6ec66');
+    }
+    if(key==='cheese')for(const x of [11,25,37]){
+      box(x,up+12,6,4,'ff9c20');box(x+1,up+12,4,6,'ffde53');box(x+2,up+12,2,2,'fff194');
+    }
+    if(key==='onion')for(const x of [15,29,38]){
+      box(x,up+9,4,2,'f1bef1');box(x+1,up+11,4,2,'bb77d5');box(x+1,up+9,2,1,'fff');
+    }
+    if(key==='stars')for(let i=0;i<15;i++)box(12+2*i,up+8+(i*3)%7,2,2,['ff4c94','ffc533','3bdfe1','b767ea'][i%4]);
+  }
+  return '<svg class="dishArt" aria-hidden="true" viewBox="0 0 52 35" shape-rendering="crispEdges">'+art+'</svg>';
+}
+const snackPrice=c=>(c<0?'−':'')+'$'+(Math.abs(c)/100).toFixed(2);
+const menuModes={off:'Service off',shop:'Buy on board',plus:'Premium included',all:'All inclusive'};
+const coffeeModes={paid:'$3 per cup',free:'Free coffee',sugar:'Free coffee · $2 sugar',off:'No coffee'};
+const waterModes={free:'Free water',paid:'$2.50 per bottle'};
+const policyNote={
+  off:'Open the trolley to start serving your menu on daily flights.',
+  shop:'Every cabin pays menu prices. Premium tickets do not include food.',
+  plus:'Meals and drinks are included in Business and First. Economy pays menu prices.',
+  all:'Every cabin gets a complimentary meal and drinks. You cover the cost.'
+};
+function menuReceipts(t){
+  return '<div class="till">'+
+    '<div><small>Items</small><b>'+num(t.orders)+'</b></div><div><small>Sales</small><b>'+money(t.revenue)+'</b></div>'+
+    '<div><small>Costs</small><b>'+money(t.cost)+'</b></div><div><small>Profit</small>'+profit(t.revenue-t.cost)+'</div></div>';
+}
+function menuReviews(list){
+  return list.map(r=>`<article class="menuReview">
+    <div><small>Day ${r.day} · ${escapeText(r.id)} · ${escapeText(r.from)} ⇄ ${escapeText(r.to)}</small>
+    <b aria-label="${r.stars} out of 5 stars">${'★'.repeat(r.stars)}<span>${'★'.repeat(5-r.stars)}</span></b></div>
+    <p>“${escapeText(r.comment)}”</p></article>`).join('');
+}
+function catering(){
+  const m=Catering.init(state);
+  const items=m.meals.map((dish,i)=>btn('trolley:edit:'+i,dishArt(dish)+
+    '<span><b>'+escapeText(dish.name)+'</b><small>'+Catering.bases[dish.base].name+' · '+snackPrice(Catering.recipe(dish).cost)+' cost</small></span>'+
+    '<strong>'+snackPrice(dish.price)+'</strong>'+sym('right',15),'menuDish')).join('');
+  const drinks=[['coffee','Coffee',coffeeModes[m.coffee]],['water','Water',waterModes[m.water]]].map(([base,label,detail])=>
+    btn('trolley:service',dishArt({base})+'<span><b>'+label+'</b><small>'+(m.mode==='all'&&detail!=='No coffee'?'Included':detail)+'</small></span>'+sym('right',15),'menuDrink')).join('');
+  const t=m.today;
+  panel.innerHTML=`<section class="galley">
+    <div class="menuBoard">
+      <div class="menuHead"><div><small>FLEET MENU</small><h2>${menuModes[m.mode]}</h2></div>
+        ${btn('trolley:service',m.mode==='off'?'Start service':'Service policy',m.mode==='off'?'primary':'secondary')}</div>
+      <p>${policyNote[m.mode]}</p>
+      <div class="menuDishes">${items}</div><div class="menuDrinks">${drinks}</div>
+      <p class="menuFoot">Tap a dish to change its recipe or price. Updates apply from the next scheduled departure. Charters bring their own lunch.</p>
+    </div>
+    <div class="menuSales">
+      <div class="menuHead"><h2>Day ${day()} sales</h2>${btn('trolley:report','Last 7 days '+sym('right',14),'quiet')}</div>
+      ${menuReceipts(t)}
+      <p>${t.pax?num(t.flights)+' flights · '+num(t.pax)+' passengers · Service '+Math.round(t.score/t.pax)+'/100':'No trolley service yet today.'}</p>
+      <div class="menuHead"><h2>Passenger notes</h2>${m.reviews.length>3?btn('trolley:reviews','See all '+sym('right',14),'quiet'):''}</div>
+      ${menuReviews(m.reviews.slice(0,3))||'<p class="firstReview">“I booked the return flight just for the pickles.”<small>Sample review · Serve a flight to hear from your passengers.</small></p>'}
+    </div></section>`;
+}
+function showMenuReport(){
+  const m=state.catering;
+  show('Trolley sales',`
+    <p>Sales and costs are included in your flights. Costs include two spare portions per 100 seats sold for each dish, rounded up.</p>
+    <h3>Today · Day ${day()}</h3>${menuReceipts(m.today)}
+    ${['Dish 1','Dish 2','Coffee','Water sold'].map((k,i)=>pair(k,num(m.today.items[i]))).join('')}
+    ${m.history.map(t=>'<h3>Day '+t.day+' · '+num(t.flights)+' flights</h3>'+menuReceipts(t)).join('')||'<p>Completed days appear here at midnight.</p>'}`,true);
+}
+function servicePolicy(){
+  const m=state.catering;
+  const choices=(label,key,items)=>'<label>'+label+'<select id="meal-'+key+'">'+Object.entries(items)
+    .map(([k,v])=>option(k,v,k===m[key])).join('')+'</select></label>';
+  show('Service policy',`<div class="mealPolicy">
+    ${choices('Who pays?','mode',menuModes)}<p id="menuNote"></p>
+    ${choices('Coffee','coffee',coffeeModes)}${choices('Water','water',waterModes)}
+    <div id="serviceSample" class="dishTaste"></div>
+    <div class="actions">${btn('close','Back','secondary')}${btn('trolley:apply','Apply policy','primary')}</div>
+    </div>`);
+  const select=$('#meal-mode');
+  if(m.mode==='off')select.value='shop';
+  const refresh=()=>{
+    const draft={...m,...serviceDraft()};
+    $('#menuNote').textContent=policyNote[draft.mode];
+    const off=draft.mode==='off';
+    $('#meal-water').disabled=off||draft.mode==='all';$('#meal-coffee').disabled=off;
+    $('#serviceSample').innerHTML=off?'<p>Menu and prices stay saved while the trolley is closed.</p>':sampleService(draft);
+  };
+  for(const el of modal.querySelectorAll('select'))el.onchange=refresh;
+  refresh();
+}
+function serviceDraft(){
+  return Object.fromEntries(['mode','coffee','water'].map(k=>[k,$('#meal-'+k).value]));
+}
+function sampleService(menu){
+  const example=Catering.quote({catering:menu,time:0},{pax:100,duration:300,
+    sold:{economy:80,business:15,first:5},segments:{Business:25,Leisure:45,Families:30}});
+  return '<small>Sample · 5h round trip · 100 passengers, 20 in premium cabins</small>'+
+    '<div class="menuHead"><span>Estimated profit '+profit(example.profit)+'</span><span>Service <b>'+example.score+'/100</b></span></div>';
+}
+function mealEditor(i){
+  const menu=state.catering,dish={...menu.meals[i],extras:menu.meals[i].extras.slice()};
+  const bases=Object.entries(Catering.bases).map(([k,b])=>'<button data-base="'+k+'">'+dishArt({base:k})+b.name+'</button>').join('');
+  const extras=Object.entries(Catering.extras).map(([k,x])=>'<button data-extra="'+k+'">'+x.name+'<small>+'+snackPrice(x.cost)+'</small></button>').join('');
+  show('Create a meal',`<div class="mealEditor">
+    <div id="mealPreview"></div>
+    <div class="mealInputs"><label>Menu name<input maxlength="26" autocomplete="off" id="mealName" value="${escapeText(dish.name)}"></label>
+      <label>Price ($)<input inputmode="decimal" id="mealPrice" type="number" step=".01" min="0" max="30" value="${(dish.price/100).toFixed(2)}"></label></div>
+    <h3>Pick a base</h3><div class="mealBases">${bases}</div>
+    <h3>Extras <small id="extraCount"></small></h3><div class="mealExtras">${extras}</div>
+    <p id="dishHint"></p>
+    <div class="actions">${btn('close','Back','secondary')}<button class="primary" id="mealConfirm">Save recipe</button></div>
+    </div>`,true);
+  const name=$('#mealName'),price=$('#mealPrice'),confirm=$('#mealConfirm');
+  function refresh(){
+    dish.name=Catering.cleanName(name.value);
+    dish.price=Math.round(price.valueAsNumber*100);
+    const valid=Catering.validMeal(dish)&&price.validity.valid;
+    const r=Catering.recipe(dish);
+    const margin=dish.price-r.cost;
+    $('#mealPreview').innerHTML=dishArt(dish)+'<div>'+pair('Cost per dish',snackPrice(r.cost))+
+      pair('Paid margin',valid?'<span class="'+(margin>=0?'gain':'loss')+'">'+snackPrice(margin)+'</span>':'—')+'</div>';
+    for(const el of modal.querySelectorAll('[data-base]'))el.setAttribute('aria-pressed',String(el.dataset.base===dish.base));
+    for(const el of modal.querySelectorAll('[data-extra]')){
+      const active=dish.extras.includes(el.dataset.extra);
+      el.setAttribute('aria-pressed',String(active));el.disabled=!active&&dish.extras.length>=4;
+    }
+    $('#extraCount').textContent=dish.extras.length+' of 4';
+    const group=['business travelers','leisure travelers','families'][r.taste.indexOf(Math.max(...r.taste))];
+    const hint=!dish.name?'Give the dish a name.':!valid?'Enter $0 to $30, with up to two decimals.':
+      r.odd?'Unusual combination. Expect fewer orders and strong opinions.':
+      dish.price>r.value*1.35?'Expensive for this recipe. Families may pass.':
+      margin<0?'Each paid order costs more than you charge.':
+      'A favorite with '+group+'.';
+    $('#dishHint').textContent=hint+(valid&&menu.mode==='off'?' Start service to sell it.':'');
+    confirm.disabled=!valid;
+  }
+  for(const el of modal.querySelectorAll('[data-base]'))el.onclick=()=>{dish.base=el.dataset.base;refresh()};
+  for(const el of modal.querySelectorAll('[data-extra]'))el.onclick=()=>{
+    const k=el.dataset.extra;
+    if(dish.extras.includes(k))dish.extras=dish.extras.filter(x=>x!==k);
+    else if(dish.extras.length<4)dish.extras.push(k);
+    refresh();
+  };
+  name.oninput=price.oninput=refresh;
+  confirm.onclick=()=>{
+    refresh();if(confirm.disabled)return;
+    menu.meals[i]=dish;
+    done(null,'Recipe saved. '+(menu.mode==='off'?'Start service to sell it.':'Ready for the next departure.'),'catering');
+  };
+  refresh();
+}
+function cateringActions(action,id,arg){
+  if(action!=='trolley')return false;
+  switch(id){
+    case 'counter':modal.close();draw('catering');break;
+    case 'service':servicePolicy();break;
+    case 'apply':
+      Object.assign(state.catering,serviceDraft());
+      done(null,'Onboard menu · '+menuModes[state.catering.mode]+'.','catering');break;
+    case 'edit':mealEditor(+arg);break;
+    case 'report':showMenuReport();break;
+    case 'reviews':show('Passenger notes',menuReviews(state.catering.reviews),true);break;
   }
   return true;
 }
@@ -4404,14 +5408,14 @@ function gapPlanner(id,start){
   });
   ($('#gapTime').onchange=()=>{
     const depart=+$('#gapTime').value;
-    const choices=cities.filter(c=>depart+c.length<=gap.end).map(c=>{
+    const choices=cities.filter(c=>depart+c.length<=gap.end&&Sim.slots(state,{from,to:c.code,plane:id}).includes(depart)).map(c=>{
       const fare=Sim.report(state,from,c.code).fare;
       const a=Sim.info(state,{from,to:c.code,plane:id,depart,fare},true);
       return {c,net:a.expectedProfit,hour:Planner.hourly(a)};
     }).sort((a,b)=>hourly?b.hour-a.hour:b.net-a.net);
     $('#gapChoices').innerHTML=choices.map(({c,net,hour})=>btn('fit:'+id+':'+c.code,
       '<span>'+locationLabel(c)+'<small>'+duration(c.length)+' · Back '+clock(depart+c.length)+'</small></span>'+
-      '<span>'+profit(net)+'<small>'+profit(hour)+' /h</small></span>'+sym('right',14),'listBtn gapOption')).join('');
+      '<span>'+profit(net)+'<small>'+profit(hour)+' /h</small></span>'+sym('right',14),'listBtn gapOption')).join('')||'<p class="rangeNote">No flight is available then. Check for refits or pick a different time.</p>';
   })();
 }
 function scheduleActions(a,id,arg){
@@ -4520,6 +5524,51 @@ function pickDestination(rows,locked,choose){
 }
 </script>
 <script>'use strict';
+// Extra management views share the same paused dialogs and autosave lifecycle.
+const departments={
+  catering:{title:'Catering',note:'Create meals, set prices and read reviews',render:catering,handle:cateringActions,action:'Edit snack',go:'trolley:edit:0'}
+};
+const standardViews={board,schedule,finances,map:routeMap,markets:marketsView,fleet,charters};
+function renderSection(){
+  const target=departments[tab]?.render||standardViews[tab];
+  target();
+}
+function companyActions(a,id,arg){
+  if(Object.hasOwn(departments,a)){
+    modal.close();draw(a);return true;
+  }
+  return Object.values(departments).some(d=>d.handle(a,id,arg));
+}
+function renderNavigation(view){
+  const section=departments[view];
+  $('nav').dataset.section=section?.title||tabs[view];
+  const main=Object.entries(tabs).map(([id,t])=>`<button class="${id===view?'active':''}" aria-pressed="${id===view}" data-go="${id}">${sym(id,22)}${t}</button>`).join('');
+  const more=!!section||Object.keys(tabs).slice(4).includes(view);
+  const title='More';
+  $('#tabs').innerHTML=main+btn('more','<span aria-hidden="true">•••</span>'+title,'moreTab'+(more?' active':'')+(section?' inCompany':''));
+}
+function companyMenu(){
+  const notes={markets:'Demand, competitors and fares',charters:'One-off contracts for today',finances:'Cash, profit and daily reports'};
+  const choices=[...Object.entries(departments).map(([id,d])=>[id,d.title,d.note]),
+    ...Object.entries(tabs).slice(4).map(([id,label])=>[id,label,notes[id]])];
+  show('More',`<div class="companyMenu">${choices.map(([id,label,note])=>
+    btn(id,sym(id,24)+'<span><b>'+label+'</b><small>'+note+'</small></span>'+sym('right',16),'listBtn'+(tab===id?' chosen':''))).join('')}</div>`);
+}
+function reputationReport(){
+  const t=state.today,latest=state.history.at(-1);
+  const satisfaction=x=>x?.rated?x.satisfaction+' / 100':'No ratings';
+  show('Reputation · '+state.rep+' / 100',`
+    <p>A good reputation attracts bookings. At midnight we combine seat occupancy with passenger satisfaction.</p>
+    <h3>Passenger satisfaction</h3>
+    ${pair('Today · '+num(t.rated||0)+' ratings',satisfaction(t))}
+    ${latest?pair('Yesterday',satisfaction(latest)):''}
+    <p>Scores of 83 or above add one point. Below 66 costs one point, or two below 50. Unrated flights have no satisfaction adjustment.</p>
+    <h3>Seats filled · ${ratio(t.pax,t.seats)}</h3>
+    ${pair('85% and up','+2')}${pair('75% to under 85%','+1')}${pair('60% to under 75%','No change')}${pair('Under 60%','−2')}${pair('No departures','−1')}
+    <div class="actions">${btn('help','How to play','secondary')}${btn('catering','Catering','primary')}</div>`);
+}
+</script>
+<script>'use strict';
 function option(value,text,selected=false,off=false){
   return `<option value="${value}" ${selected?'selected':''} ${off?'disabled':''}>${text}</option>`;
 }
@@ -4529,6 +5578,7 @@ function preview(r,a=Sim.info(state,r,true),summary=false){
     ${summary?'':pair(a.status==='Tomorrow'?'Starts tomorrow':'Departs today',clock(r.depart)+' → '+clock(r.depart+a.duration)+' · '+duration(a.duration))}
     ${a.risk?pair('Mechanical cancellation risk','<span class="loss">'+riskLabel(a.risk)+'</span>'):''}
     ${pair('Passengers',a.pax+' / '+a.seats)}${segmentText(a.segments)}
+    ${CabinUI.forecast(a)}
     ${pair('Revenue',money(a.revenue))}${pair('Trip cost',money(a.cost))}
     ${!summary||a.risk?pair(r.charter?'Charter profit':'Estimated trip profit',profit(a.profit)):''}
     ${a.risk?pair('Average including risk',profit(a.expectedProfit))+pair('If cancelled',profit(-a.failureCost)):''}
@@ -4550,7 +5600,7 @@ function plan(to,id,existing,from,preferred){
   let report=Sim.report(state,origin,to);
   draft=existing?{...existing,from:origin,to,plane:id||existing.plane}:{from:origin,to,plane:id,fare:report.fare};
   if(preferred!=null)draft.depart=preferred;
-  if(existing&&(origin!==existing.from||to!==existing.to)){draft.fare=report.fare;draft.plane=undefined}
+  if(existing&&(origin!==existing.from||to!==existing.to)){draft.fare=report.fare;draft.plane=undefined;CabinUI.resetFares(draft)}
   const first=state.guide&&!state.routes.length&&!state.guide.result;
   let locked=true;
   show(existing?'Edit '+existing.id:'Plan flight',`
@@ -4561,8 +5611,9 @@ function plan(to,id,existing,from,preferred){
     <button id="lockPlane" ${planes.length===1?'disabled':''}></button></div>
     <div class="chooseCity">Destination<button id="dest" aria-haspopup="dialog"></button></div>
     <label>Departure<select id="depart"></select></label>
-    <label>Fare ($)<input type="number" inputmode="numeric" min="1" max="9999" step="1" id="fare" value="${draft.fare}"></label></div>
+    <label><span id="baseFareLabel">Fare ($)</span><input type="number" inputmode="numeric" min="1" max="9999" step="1" id="fare" value="${draft.fare}"></label></div>
     <div id="miniDay"></div>
+    <div id="premiumPrices"></div>
     <div id="fareInfo"></div><div id="forecast"></div><div class="actions">
     ${existing?btn('remove:'+existing.id,'Cancel route','danger'):btn('close','Back','secondary')}
     ${btn('save',existing?'Save changes':'Schedule flight','primary')}</div>`,true);
@@ -4584,6 +5635,7 @@ function plan(to,id,existing,from,preferred){
     if(!Number.isFinite(draft.depart)&&a.km<=t.range)err='No free slot for this round trip. Choose another aircraft or a closer destination.';
     const flight=err?null:Sim.info(state,draft,true);
     $('#miniDay').innerHTML=miniature(draft,flight);
+    CabinUI.priceInputs(draft,refresh);
     $('#forecast').innerHTML=err?'<p class="warn">'+err+'</p>':preview(draft,flight,true);
     $('#miniDay').classList.toggle('unavailable',!Number.isFinite(draft.depart));
     if(!err&&!first){
@@ -4592,10 +5644,12 @@ function plan(to,id,existing,from,preferred){
       const fixed=t.upkeep+(plane(draft.plane).leased?t.lease:0);
       const perDay=state.routes.filter(r=>!r.charter&&r.id!==draft.id&&r.plane===draft.plane).length+1;
       const seats=Math.ceil((flight.cost+fixed/perDay)/draft.fare);
+      const mixed=flight.cabin?.business||flight.cabin?.first||flight.catering?.profit;
       $('#forecast').insertAdjacentHTML('beforeend','<p class="fareTip">'+
         (other.length?'You already fly this pair. Adding seats can cut bookings on your other flights. ':
-        seats>t.seats?'Even full, this flight won’t cover its share of aircraft bills. Try another trip or fare. ':
-        'Break-even load including '+(perDay>1?'a share of ':'')+'aircraft bills, before base costs · '+seats+' / '+t.seats+'. ')+
+        mixed?'After a share of aircraft bills and before base costs · '+money(flight.expectedProfit-fixed/perDay)+'. ':
+        seats>flight.seats?'Even full, this flight won’t cover its share of aircraft bills. Try another trip or fare. ':
+        'Break-even load including '+(perDay>1?'a share of ':'')+'aircraft bills, before base costs · '+seats+' / '+flight.seats+'. ')+
         (flight.status==='Tomorrow'?'Tomorrow’s estimate uses current rival fares.':'')+'</p>');
     }
     if(first&&!err){
@@ -4605,7 +5659,7 @@ function plan(to,id,existing,from,preferred){
     $('[data-go="save"]').disabled=!!err;
   }
   function slots(auto=false){
-    if(!draft.plane||auto)draft.plane=Planner.quote(state,draft,false).r.plane;
+    if(!draft.plane||auto)draft=Planner.quote(state,draft,false).r;
     $('#air').value=draft.plane;
     const available=Sim.slots(state,draft);
     draft.depart=Planner.departure(available,draft.depart,minute());
@@ -4626,12 +5680,12 @@ function plan(to,id,existing,from,preferred){
     const direction=e.key==='ArrowDown'?1:-1;
     for(let i=local.findIndex(c=>c.code===draft.to)+direction;local[i];i+=direction){
       const to=local[i].code;
-      const q=Planner.quote(state,{...draft,to,fare:Sim.report(state,origin,to).fare},locked);
+      const q=Planner.quote(state,{...draft,to,businessFare:undefined,firstFare:undefined,fare:Sim.report(state,origin,to).fare},locked);
       if(!q.reason){choose(q);break}
     }
   };
   $('#lockPlane').onclick=()=>{locked=!locked;slots(!locked)};
-  $('#air').onchange=e=>{locked=true;draft.plane=e.target.value;slots()};
+  $('#air').onchange=e=>{locked=true;draft.plane=e.target.value;CabinUI.resetFares(draft);slots()};
   $('#depart').onchange=e=>{draft.depart=+e.target.value;refresh()};
   $('#fare').oninput=e=>{draft.fare=e.target.valueAsNumber;refresh()};
   slots();
@@ -4647,6 +5701,7 @@ function flight(id){
   ${pair(Sim.city(r.from).city+' ⇄ '+Sim.city(r.to).city,type(r.plane).name+' · '+r.plane)}
   ${pair(r.charter?r.client:'Daily service',clock(r.depart)+' – '+clock(r.depart+a.duration))}
   ${pair('Passengers',a.pax+' / '+a.seats)}
+  ${CabinUI.forecast(a)}
   ${pair('Revenue',money(a.revenue))}${pair('Trip cost',money(a.cost))}${pair('Trip profit',profit(a.profit))}
   ${segmentText(a.segments)}<p>${live?'This aircraft is away. It returns to '+r.from+' at '+clock(r.depart+a.duration)+'.':complete?'Charter complete. The aircraft is back at '+r.from+'.':'This one-off charter leaves today.'}</p>
   <div class="actions">${live||complete?'':btn('remove:'+id,'Cancel charter','danger')}${btn('close','Close','secondary')}</div>`);
@@ -4669,7 +5724,9 @@ function help(){
     <h3>Experiment safely</h3><p>Save a copy in the gear menu to play a different strategy in another slot. Select Save slots on the main menu to return to the original.</p>
     <h3>Open a base</h3><p>Search Bases for any airport. Check the opening fee, daily cost and reachable markets. You only need a base at the starting end of a route. Buy or lease a plane there, or transfer one with a clear schedule from Fleet.</p>
     <h3>Watch the competition</h3><p>Markets shows demand and competitors in both directions. Business travelers value timing and reputation. Families care most about price. Rivals change prices and schedules overnight and new airlines can enter the market. Difficulty controls how quickly they act.</p>
-    <h3>Build your reputation</h3><p> A daily load of 75% or more builds reputation. Below 60% it falls. A good reputation brings in more bookings.</p>
+    <h3>Cabins and meals</h3><p>Pick a layout when you add a plane or refit it in Fleet. One Business seat takes the space of two Economy seats. First takes four. Look for premium fares in the planner.</p>
+    <p>Open More → Catering. Combine a main item with toppings, name your creations and price them. Choose who pays, then check sales and reviews after a departure. Higher prices can discourage orders. Try the sugar surcharge at your own risk.</p>
+    <h3>Build your reputation</h3><p>Daily seat occupancy and passenger satisfaction both affect reputation. Tap the star to see the breakdown. A good reputation brings in more bookings.</p>
     <h3>Watch the cash</h3><p>Flight profits post on departure. Figures for upcoming trips are forecasts. Leases, upkeep and office costs are paid at midnight. Your bank closes the airline at −$50,000. Otherwise you can play as long as you like.</p>
     <h3>Time controls</h3><p>Space pauses or resumes. Keys 1, 2 and 3 set speed to 1×, 5× and 20×. Skip day runs to 08:00 tomorrow. The clock stops while a dialog is open or the page is hidden.</p>
     ${btn('close',atTitle?'Back to menu':'Back to game','primary')}`);
@@ -4705,7 +5762,7 @@ function advance(m,skip=false){
   if(crossed||Math.floor(prevTime/30)!==Math.floor(minute()/30)||bulletins.length){
     if(tab==='map')mapFocus(selected);
     else if(tab==='markets')marketReport()
-    else ({board,schedule,finances,charters,fleet})[tab]();
+    else renderSection();
     updateGuide();storeGame();
   }
 }
@@ -4720,6 +5777,7 @@ document.addEventListener('click',event=>{
   const [a,id,arg]=button.dataset.go.split(':');
   if(sound&&a!=='sound')tone([440]);
   if(Object.hasOwn(tabs,a)){modal.close();draw(a);return}
+  if(companyActions(a,id,arg))return;
   if(scheduleActions(a,id,arg)||profiles(a,id,arg)||hangarActions(a,id,arg)||operations(a,id,arg))return;
   switch(a){
     case 'sound':
@@ -4730,12 +5788,12 @@ document.addEventListener('click',event=>{
     case 'speed':tempo(+id);break;
     case 'skip':advance(1440-minute()+480,true);break;
     case 'city':mapFocus(id);window.Globe?.focus(id);if(matchMedia('(max-width:760px)').matches)$('#market').scrollIntoView({block:'nearest'});break;
-    case 'more':show('More', '<div class="menu moreMenu">'+Object.entries(tabs).slice(4).map(([key,title])=>btn(key,sym(key,22)+title,'listBtn')).join('')+'</div>');break;
+    case 'more':companyMenu();break;
     case 'settings':settings();break;
     case 'help':help();break;
     case 'install':installGuide();break;
-    case 'credits':show('Credits & licenses','<p>Flywardly 0.5.2 · Original airline sandbox<br>Airport illustration generated with OpenAI. Map data from Natural Earth via world-atlas.</p><pre id="credits"></pre>',true);$('#credits').textContent=window.licenses||'See third-party notices in the offline edition.';break;
-    case 'rep':show('Reputation · '+state.rep+' / 100','<p>Keeping planes full brings more bookings. Reputation changes at midnight based on the percentage of seats filled across the fleet.</p>'+pair('85% and up','+2')+pair('75% to under 85%','+1')+pair('60% to under 75%','No change')+pair('Under 60%','−2')+pair('No departures','−1')+'<p>Try lowering fares on quiet routes or using smaller aircraft.</p>'+btn('help','How to play','secondary'));break;
+    case 'credits':show('Credits & licenses','<p>Flywardly 0.6.0 · Original airline sandbox<br>Airport illustration generated with OpenAI. Map data from Natural Earth via world-atlas.</p><pre id="credits"></pre>',true);$('#credits').textContent=window.licenses||'See third-party notices in the offline edition.';break;
+    case 'rep':reputationReport();break;
     case 'compact':compact=!compact;storeGame();draw();modal.close();break;
     case 'title':titleScreen();break;
     case 'continue':enterGame();break;
@@ -4748,7 +5806,7 @@ document.addEventListener('click',event=>{
     case 'shop':shop(id);break;
     case 'buy':case 'lease':confirmAircraft(id,a==='lease');break;
     case 'rent':case 'own':{
-      const err=Sim.acquire(state,id,a==='rent',shopBase);
+      const err=Sim.acquire(state,id,a==='rent',shopBase,CabinUI.current());
       if(!err)hub=shopBase;
       done(err,Sim.model(id).name+' joined your fleet at '+shopBase+'.',state.guide?'board':'fleet');break;
     }

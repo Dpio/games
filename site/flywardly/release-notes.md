@@ -1,4 +1,10 @@
-# Flywardly 0.5.2
+# Flywardly 0.6.0
+
+- In **Fleet**, open **Cabin layout** when buying or leasing. Pick a preset or adjust seat counts. Try a destination to preview ticket revenue. Existing aircraft can refit during a two-hour gap.
+- **More → Catering → Edit snack** lets you name two recipes, choose toppings and set prices. Try a hot dog with pickles or a sundae with mustard. Tap **Start service** to decide who pays. You can even give away the coffee and charge for sugar.
+- Skip a day and check passenger notes, trolley profit and your reputation. Old saves start with Economy seats and service off.
+
+## 0.5.2
 
 [Play Flywardly](https://dpio.github.io/games/flywardly/) and run your own airline from London Heathrow.
 
