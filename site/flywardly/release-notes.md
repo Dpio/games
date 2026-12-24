@@ -1,6 +1,14 @@
-# Flywardly 0.5.1
+# Flywardly 0.5.2
 
 [Play Flywardly](https://dpio.github.io/games/flywardly/) and run your own airline from London Heathrow.
+
+- Pick an aircraft in **Plan flight**. It stays locked while you compare destinations. Tap **Locked** for Auto when several aircraft share a base.
+- Tap **Compare** to search cities, airports and countries. Sort by distance, round-trip duration, trip profit or profit per hour. Filter to the chosen departure time.
+- Preview the new service on a 24-hour timeline and see the gap before the next trip. Editing or moving a flight previews its replacement.
+- **Schedule → Fill gap** now ranks trips by total or hourly profit. Both estimates account for cancellation risk before daily bills. Hourly profit includes turnaround time.
+- Existing saves remain compatible. Reopen online for the update.
+
+## 0.5.1
 
 - Use the phone navigation bar to manage flights, schedules, fleet and bases. More opens markets, charters and finances.
 - Swipe the schedule across the day. Tap a flight to move it or a gap to plan a trip.
