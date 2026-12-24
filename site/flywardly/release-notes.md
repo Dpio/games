@@ -1,4 +1,10 @@
-# Flywardly 0.6.0
+# Flywardly 0.7.0
+
+- In **More → Hubs**, preview connections at any base before paying for a desk. With an idle plane in London, tap **Try a schedule**. Try a Swift in Economy.
+- Connect Edinburgh and Paris through Heathrow by scheduling Edinburgh twice with Paris in between. Allow 45–180 minutes after each return. The three round trips can use different aircraft.
+- Open the desk to sell tickets. Watch travelers in transit, check yesterday’s earnings and keep the onward flights in good repair.
+
+## 0.6.0
 
 - In **Fleet**, open **Cabin layout** when buying or leasing. Pick a preset or adjust seat counts. Try a destination to preview ticket revenue. Existing aircraft can refit during a two-hour gap.
 - **More → Catering → Edit snack** lets you name two recipes, choose toppings and set prices. Try a hot dog with pickles or a sundae with mustard. Tap **Start service** to decide who pays. You can even give away the coffee and charge for sugar.
