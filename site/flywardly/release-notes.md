@@ -1,4 +1,13 @@
-# Flywardly 0.9.0
+# Flywardly 1.0.0
+
+[Play Flywardly](https://dpio.github.io/games/flywardly/)
+
+- Choose **New game → Custom sandbox** for a starting budget from $100,000 to $10 million. Add any second base free alongside London. Keep the rivals or choose Solo. The original guided start is still available.
+- **More → Milestones** has 12 collectible badges. Tap a badge for a hint. Serve a hot dog with pickles to earn **Big dill** at midnight.
+- **More → Finances** now lets you tap a completed day for an itemized report. Compare onboard margin, staffing, marketing, hub costs and sales.
+- Continue an existing airline or start in another slot. To update an installed copy, close it and reopen online. Look for version 1.0.0.
+
+## 0.9.0
 
 - In **More → Staff**, compare agency service with hiring pilots, cabin crew and ground staff. Match the fleet or adjust each headcount. Choose Lean, Standard or Generous pay.
 - Check morale, vacancies and savings over seven days. When **More !** appears, open Staff to resolve a disruption. Strike notices give you two days to negotiate or arrange relief.
