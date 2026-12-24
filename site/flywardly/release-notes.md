@@ -1,10 +1,16 @@
-# Flywardly 1.0.2
+# Flywardly 1.0.3
 
 [Play Flywardly](https://dpio.github.io/games/flywardly/)
 
+- Tap the airport name on **Flights** to switch between your bases. The skyline changes immediately. You’ll see the switcher once you have two bases.
+- **Manage base** now shows the local skyline. Opening or managing a base, choosing a map origin, filtering the fleet or schedule by base, and selecting a connection airport also change the view.
+- Continue returns to the last base you managed. Your permanent headquarters still appears on the main menu. Closing the active base returns you to headquarters.
+
+## 1.0.2
+
 - Preview your skyline in **New game → Home airport**. Look for Warsaw’s Palace of Culture, Tokyo Tower against Mount Fuji and the sails of Sydney Harbour.
 - All 85 airports have a repeatable scene. London keeps the original artwork. The other airports share regional scenery with local variations.
-- Continue an existing airline to see its home skyline. Changing operating bases leaves your home view in place. The scenery works offline.
+- Continue an existing airline to see its home skyline. The scenery works offline.
 
 ## 1.0.1
 
