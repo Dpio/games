@@ -1,4 +1,10 @@
-# Flywardly 0.8.0
+# Flywardly 0.9.0
+
+- In **More → Staff**, compare agency service with hiring pilots, cabin crew and ground staff. Match the fleet or adjust each headcount. Choose Lean, Standard or Generous pay.
+- Check morale, vacancies and savings over seven days. When **More !** appears, open Staff to resolve a disruption. Strike notices give you two days to negotiate or arrange relief.
+- Existing airlines keep agency staff until you hire. The flight board and Markets now include connecting passengers in seat occupancy and market share.
+
+## 0.8.0
 
 - In **More → Brand → Design airline**, name your airline, choose paint colors and put a wing, heart or bolt on the tail. Cosmetic changes are free.
 - Compare ads and rewards against the next eight departures. Ads expire automatically. Rewards cost $4 per passenger on regular direct tickets and can be paused without losing credits.
